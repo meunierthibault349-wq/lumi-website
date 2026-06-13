@@ -1,0 +1,2878 @@
+<!DOCTYPE html>
+<html lang="fr" data-hero="1">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<!-- SEO fondamental -->
+<title>Lumi — Cabinet de conseil opérationnel · Digital, Web & IA</title>
+<meta name="description" content="Lumi est un cabinet de conseil opérationnel en stratégie digitale, développement web et automatisation IA. Un seul interlocuteur, de l'idée au résultat mesurable — sans sous-traitance." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://lumi-conseil.fr/" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://lumi-conseil.fr/" />
+<meta property="og:title" content="Lumi — Cabinet de conseil opérationnel · Digital, Web & IA" />
+<meta property="og:description" content="Stratégie digitale, développement web et automatisation IA pour les TPE/PME. Un seul interlocuteur, de l'idée au résultat mesurable." />
+<meta property="og:locale" content="fr_FR" />
+<meta property="og:site_name" content="Lumi" />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Lumi — Cabinet de conseil opérationnel · Digital, Web & IA" />
+<meta name="twitter:description" content="Stratégie digitale, développement web et automatisation IA pour les TPE/PME. Un seul interlocuteur, de l'idée au résultat mesurable." />
+
+<!-- Schema.org JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Lumi",
+  "description": "Cabinet de conseil opérationnel en stratégie digitale, développement web et automatisation IA pour les TPE/PME et commerces de ville.",
+  "url": "https://lumi-conseil.fr/",
+  "telephone": "",
+  "email": "contact@lumi.fr",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Vichy",
+    "addressRegion": "Auvergne-Rhône-Alpes",
+    "addressCountry": "FR"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "France"
+  },
+  "serviceType": [
+    "Stratégie digitale",
+    "Développement web",
+    "Social Media",
+    "Automatisation IA"
+  ],
+  "priceRange": "€€",
+  "founder": {
+    "@type": "Person",
+    "name": "Thibault Meunier"
+  }
+}
+</script>
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230D9488'/%3E%3Cstop offset='1' stop-color='%23EF9F27'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='120' height='120' rx='24' fill='url(%23g)'/%3E%3Crect x='3' y='3' width='114' height='114' rx='22' fill='%230B1120'/%3E%3Crect x='36' y='28' width='14' height='52' rx='4' fill='%230D9488'/%3E%3Crect x='36' y='66' width='44' height='14' rx='4' fill='%230D9488'/%3E%3C/svg%3E" />
+
+<!-- Performance : preconnect + preload fonts critiques -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Inter:wght@300;400;500&family=Plus+Jakarta+Sans:wght@400;700;800&display=swap" />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Inter:wght@300;400;500&family=Plus+Jakarta+Sans:wght@400;700;800&display=swap" rel="stylesheet" />
+<style>
+/* ============================================================
+   LUMI — Cabinet de Conseil Opérationnel
+   Identité officielle :
+     Nuit Lumi #0B1120 · Teal Lumi #0D9488 · Amber Signal #EF9F27
+     Blanc Lumi #F8FFFE · Teal moyen #5DCAA5
+   Type : Outfit (titres) · Inter (corps) · Plus Jakarta Sans (wordmark)
+   ============================================================ */
+
+/* ---------- 0. Skip link accessibilité ---------- */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 16px;
+  z-index: 9999;
+  background: var(--accent-cta);
+  color: #F8FFFE;
+  padding: 12px 20px;
+  border-radius: 0 0 10px 10px;
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  transition: top 0.2s;
+}
+.skip-link:focus { top: 0; }
+
+/* ---------- 1. Tokens & reset ---------- */
+:root {
+  /* fonds nuit Lumi */
+  --bg:          #0B1120;
+  --bg-2:        #0d1526;
+  --surface:     #121c31;
+  --surface-2:   #17223b;
+  --border:      rgba(159, 177, 198, 0.12);
+  --border-2:    rgba(159, 177, 198, 0.22);
+
+  /* texte */
+  --text:        #F8FFFE;
+  --text-muted:  #9fb1c6;
+  --text-dim:    #64748b;
+
+  /* accent paramétrable — teal Lumi (teinte fixe, lisible sur nuit) */
+  --accent-l: 0.78;
+  --accent-c: 0.095;
+  --accent-h: 173;
+  --accent:        oklch(var(--accent-l) var(--accent-c) var(--accent-h));
+  --accent-bright: oklch(0.88 calc(var(--accent-c) * 0.8) var(--accent-h));
+  --accent-deep:   oklch(0.55 var(--accent-c) var(--accent-h));
+  --accent-soft:   oklch(var(--accent-l) var(--accent-c) var(--accent-h) / 0.13);
+  --accent-line:   oklch(var(--accent-l) var(--accent-c) var(--accent-h) / 0.38);
+  --accent-glow:   oklch(var(--accent-l) var(--accent-c) var(--accent-h) / 0.42);
+  --accent-cta:       #0D9488;
+  --accent-cta-hover: #12b3a3;
+  --accent-ink:       #F8FFFE;
+
+  /* Amber Signal */
+  --amber:       #EF9F27;
+  --amber-bright:#ffb74d;
+  --amber-soft:  rgba(239, 159, 39, 0.14);
+  --amber-line:  rgba(239, 159, 39, 0.40);
+  --amber-glow:  rgba(239, 159, 39, 0.42);
+
+  --maxw: 1180px;
+  --gutter: clamp(20px, 5vw, 64px);
+  --radius: 16px;
+  --radius-lg: 22px;
+
+  --font-display: 'Outfit', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 16.5px;
+  line-height: 1.75;
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+/* Focus-visible global — navigation clavier WCAG AA */
+:focus-visible {
+  outline: 2.5px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+:focus:not(:focus-visible) { outline: none; }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  margin: 0;
+  text-wrap: balance;
+}
+
+p { margin: 0; text-wrap: pretty; }
+a { color: inherit; text-decoration: none; }
+img, svg { max-width: 100%; }
+
+::selection { background: var(--accent-glow); color: var(--text); }
+
+/* ---------- 2. Layout helpers ---------- */
+.wrap {
+  width: 100%;
+  max-width: var(--maxw);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section { position: relative; padding-block: clamp(76px, 10vw, 140px); }
+.section--tight { padding-block: clamp(60px, 7.5vw, 104px); }
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 22px;
+}
+.eyebrow::before {
+  content: "";
+  width: 26px; height: 1px;
+  background: var(--accent-line);
+}
+
+.section-head { max-width: 660px; margin-bottom: clamp(42px, 5.5vw, 68px); }
+.section-head h2 { font-size: clamp(29px, 4.2vw, 50px); }
+.section-head p {
+  margin-top: 20px;
+  color: var(--text-muted);
+  font-size: clamp(16px, 1.7vw, 19px);
+}
+
+/* ---------- 3. Buttons ---------- */
+.btn {
+  --pad-y: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: var(--pad-y) 26px;
+  border-radius: 100px;
+  font-family: var(--font-body);
+  font-size: 15.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform .35s var(--ease), box-shadow .35s var(--ease),
+              background .25s var(--ease), border-color .25s var(--ease), color .25s var(--ease);
+  white-space: nowrap;
+  touch-action: manipulation; /* supprime le délai 300ms sur mobile */
+  min-height: 44px; /* touch target WCAG — minimum 44px */
+}
+.btn svg { width: 17px; height: 17px; transition: transform .35s var(--ease); }
+
+.btn--primary {
+  background: var(--accent-cta);
+  color: var(--accent-ink);
+  box-shadow: 0 8px 30px -12px var(--accent-glow);
+}
+.btn--primary:hover {
+  transform: translateY(-2px);
+  background: var(--accent-cta-hover);
+  box-shadow: 0 0 26px -4px var(--accent-glow), 0 14px 40px -14px var(--accent-glow);
+}
+.btn--primary:hover svg { transform: translateX(3px); }
+
+.btn--ghost {
+  background: transparent;
+  color: var(--text);
+  border-color: var(--border-2);
+}
+.btn--ghost:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-line);
+  background: var(--accent-soft);
+}
+
+.btn--lg { --pad-y: 17px; padding-inline: 32px; font-size: 16.5px; }
+
+.link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  color: var(--accent);
+  font-size: 15px;
+}
+.link-arrow svg { width: 16px; height: 16px; transition: transform .35s var(--ease); }
+.link-arrow:hover svg { transform: translateX(4px); }
+
+/* ---------- 4. Bandeau top ---------- */
+.topbar {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 110;
+  background: linear-gradient(90deg, var(--accent-cta), oklch(0.62 0.12 200));
+  color: var(--accent-ink);
+  overflow: hidden;
+  max-height: 52px;
+  transition: max-height .45s var(--ease), opacity .35s var(--ease);
+}
+.topbar.is-hidden { max-height: 0; opacity: 0; pointer-events: none; }
+.topbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  height: 52px;
+  padding-inline: var(--gutter);
+  position: relative;
+}
+.topbar__text {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.topbar__text strong { font-weight: 700; }
+.topbar__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  background: rgba(255,255,255,.18);
+  border: 1px solid rgba(255,255,255,.35);
+  border-radius: 100px;
+  padding: 5px 14px;
+  white-space: nowrap;
+  transition: background .2s, transform .2s var(--ease);
+  flex-shrink: 0;
+}
+.topbar__cta:hover { background: rgba(255,255,255,.28); transform: translateY(-1px); }
+.topbar__close {
+  position: absolute;
+  right: var(--gutter);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255,255,255,.15);
+  color: #fff;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: background .2s;
+  flex-shrink: 0;
+}
+.topbar__close:hover { background: rgba(255,255,255,.28); }
+.topbar__close svg { width: 15px; height: 15px; }
+
+/* Bouton "rouvrir le bandeau" */
+.topbar-restore {
+  position: fixed;
+  top: 0; left: 50%;
+  transform: translateX(-50%);
+  z-index: 109;
+  background: var(--accent-cta);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  padding: 4px 16px;
+  border-radius: 0 0 10px 10px;
+  border: none;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .3s var(--ease);
+}
+.topbar-restore.visible { opacity: 1; pointer-events: all; }
+
+/* ---------- Header / Nav ---------- */
+.header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 100;
+  top: 52px;
+  transition: background .4s var(--ease), border-color .4s var(--ease), backdrop-filter .4s, top .45s var(--ease);
+  border-bottom: 1px solid transparent;
+}
+.header.topbar-closed { top: 0; }
+.header.is-stuck {
+  background: color-mix(in oklab, var(--bg) 78%, transparent);
+  backdrop-filter: blur(16px) saturate(140%);
+  border-bottom-color: var(--border);
+}
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+}
+
+/* Wrapper gradient border de l'icône */
+.brand__icon-wrap {
+  flex-shrink: 0;
+  width: 38px; height: 38px;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #0D9488, #EF9F27);
+  padding: 1.5px;
+  display: block;
+  box-shadow:
+    0 0 10px 0px rgba(13, 148, 136, 0.50),
+    0 0 22px 2px rgba(239, 159, 39, 0.22);
+  animation: logo-glow 3.6s ease-in-out infinite alternate;
+}
+@keyframes logo-glow {
+  0%   { box-shadow: 0 0 10px 0px rgba(13,148,136,.50), 0 0 22px 2px rgba(239,159,39,.22); }
+  100% { box-shadow: 0 0 16px 3px rgba(13,148,136,.70), 0 0 30px 4px rgba(239,159,39,.38); }
+}
+
+/* Inner badge fond nuit */
+.brand__icon-inner {
+  width: 100%; height: 100%;
+  border-radius: 11px;
+  background: #0B1120;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* SVG L teal à l'intérieur du badge */
+.brand__mark {
+  width: 20px; height: 20px;
+  display: block;
+  flex-shrink: 0;
+}
+
+/* Partie texte : wordmark + tagline empilés */
+.brand__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  line-height: 1;
+}
+
+.brand__wordmark {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: 0.06em;
+  background: linear-gradient(135deg, #5DCAA5, #EF9F27);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+}
+
+.brand__tagline {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-weight: 400;
+  font-size: 9.5px;
+  letter-spacing: 0.08em;
+  color: #5DCAA5;
+  line-height: 1;
+  margin-top: 3px;
+  text-transform: uppercase;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; box-shadow: 0 0 12px 1px var(--amber-glow); }
+  50% { opacity: .65; box-shadow: 0 0 18px 3px var(--amber-glow); }
+}
+.nav { display: flex; align-items: center; gap: 38px; }
+.nav__links {
+  display: flex; gap: 34px;
+  list-style: none; margin: 0; padding: 0;
+}
+.nav__links a {
+  font-size: 15px; font-weight: 500;
+  color: var(--text-muted);
+  position: relative;
+  transition: color .25s;
+}
+.nav__links a::after {
+  content: "";
+  position: absolute; left: 0; bottom: -6px;
+  width: 100%; height: 1.5px;
+  background: var(--accent);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform .3s var(--ease);
+}
+.nav__links a:hover { color: var(--text); }
+.nav__links a:hover::after { transform: scaleX(1); }
+
+.nav__toggle {
+  display: none;
+  background: none; border: 1px solid var(--border-2);
+  border-radius: 10px;
+  width: 44px; height: 44px;
+  cursor: pointer; color: var(--text);
+  align-items: center; justify-content: center;
+  touch-action: manipulation;
+}
+
+/* ---------- 5. Hero ---------- */
+.hero {
+  position: relative;
+  padding-top: clamp(180px, 20svh, 248px); /* svh — viewport dynamique mobile (barre navigateur) */
+  padding-bottom: clamp(76px, 9vw, 132px);
+  overflow: hidden;
+}
+.aurora {
+  position: absolute;
+  inset: -20% -10% auto -10%;
+  height: 120%;
+  z-index: 0; pointer-events: none;
+  filter: blur(64px);
+  opacity: .8;
+}
+.aurora span { position: absolute; border-radius: 50%; mix-blend-mode: screen; }
+.aurora .b1 {
+  width: 46vw; height: 46vw; left: -6vw; top: -8vw;
+  background: radial-gradient(circle at 50% 50%, var(--accent-glow), transparent 65%);
+  animation: drift1 18s var(--ease) infinite alternate;
+}
+.aurora .b2 {
+  width: 38vw; height: 38vw; right: -4vw; top: 2vw;
+  background: radial-gradient(circle at 50% 50%, oklch(0.62 0.10 var(--accent-h) / 0.42), transparent 65%);
+  animation: drift2 22s var(--ease) infinite alternate;
+}
+.aurora .b3 {
+  width: 30vw; height: 30vw; left: 32vw; top: 16vw;
+  background: radial-gradient(circle at 50% 50%, var(--amber-glow), transparent 60%);
+  opacity: .5;
+  animation: drift3 26s var(--ease) infinite alternate;
+}
+@keyframes drift1 { to { transform: translate(8vw, 6vw) scale(1.15); } }
+@keyframes drift2 { to { transform: translate(-7vw, 5vw) scale(1.2); } }
+@keyframes drift3 { to { transform: translate(5vw, -6vw) scale(1.1); } }
+
+.grid-overlay {
+  position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background-image:
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 64px 64px;
+  -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 30%, #000 30%, transparent 75%);
+          mask-image: radial-gradient(ellipse 80% 70% at 50% 30%, #000 30%, transparent 75%);
+  opacity: .5;
+}
+
+.hero__inner { position: relative; z-index: 2; }
+
+.badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 15px 7px 11px;
+  border: 1px solid var(--border-2);
+  border-radius: 100px;
+  background: color-mix(in oklab, var(--surface) 70%, transparent);
+  font-size: 13.5px; font-weight: 500;
+  color: var(--text-muted);
+  backdrop-filter: blur(8px);
+}
+.badge-pill b { color: var(--text); font-weight: 700; }
+.badge-pill .tag {
+  font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+  color: var(--accent-ink); background: var(--accent-cta);
+  padding: 2px 9px; border-radius: 100px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6.2vw, 80px);
+  letter-spacing: -0.03em;
+  margin-top: 26px;
+}
+.hero h1 .glow {
+  color: var(--accent);
+  text-shadow: 0 0 38px var(--accent-glow);
+}
+.hero__sub {
+  margin-top: 26px;
+  font-size: clamp(17px, 1.9vw, 21px);
+  color: var(--text-muted);
+  max-width: 600px;
+}
+.hero__cta { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 38px; }
+.hero__meta {
+  display: flex; flex-wrap: wrap; gap: 30px;
+  margin-top: 46px; padding-top: 30px;
+  border-top: 1px solid var(--border);
+}
+.hero__meta .stat strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 30px; font-weight: 700; letter-spacing: -0.02em;
+  color: var(--amber);
+}
+.hero__meta .stat span { font-size: 13.5px; color: var(--text-dim); }
+
+/* mock dashboard */
+.mock {
+  position: relative;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(160deg, var(--surface-2), var(--surface));
+  border: 1px solid var(--border-2);
+  padding: 18px;
+  box-shadow: 0 40px 80px -30px rgba(0,0,0,.7), 0 0 0 1px var(--border);
+  overflow: hidden;
+}
+.mock::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: radial-gradient(120% 80% at 100% 0%, var(--accent-soft), transparent 55%);
+  pointer-events: none;
+}
+.mock__bar {
+  display: flex; align-items: center; gap: 7px;
+  padding-bottom: 14px; margin-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+.mock__bar i { width: 10px; height: 10px; border-radius: 50%; background: var(--border-2); }
+.mock__bar i:first-child { background: var(--amber); }
+.mock__bar .url { margin-left: 10px; font-size: 12px; color: var(--text-dim); }
+.mock__row { display: flex; gap: 14px; }
+.mock__card {
+  flex: 1;
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.mock__card .k { font-size: 11px; color: var(--text-dim); letter-spacing: .04em; }
+.mock__card .v {
+  font-family: var(--font-display); font-size: 24px; font-weight: 700; margin-top: 4px;
+}
+.mock__card .v.up { color: var(--accent); }
+.mock__card .v.amber { color: var(--amber); }
+.mock__chart {
+  margin-top: 14px; height: 120px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg-2);
+  padding: 14px;
+  display: flex; align-items: flex-end; gap: 8px;
+}
+.mock__chart b {
+  flex: 1; height: 60%; align-self: flex-end;
+  border-radius: 4px 4px 2px 2px;
+  background: linear-gradient(180deg, var(--accent), var(--accent-deep));
+  opacity: .9;
+  transform-origin: bottom;
+  animation: bar 2.6s var(--ease) infinite alternate;
+}
+.mock__chart b:nth-child(1){ height:42% } .mock__chart b:nth-child(2){ height:66%; animation-delay:.2s }
+.mock__chart b:nth-child(3){ height:52%; animation-delay:.4s } .mock__chart b:nth-child(4){ height:82%; animation-delay:.6s }
+.mock__chart b:nth-child(5){ height:60%; animation-delay:.8s } .mock__chart b:nth-child(6){ height:96%; animation-delay:1s; background:linear-gradient(180deg, var(--amber), var(--amber)); opacity:.92 }
+.mock__chart b:nth-child(7){ height:74%; animation-delay:1.2s }
+@keyframes bar { to { transform: scaleY(.72); } }
+
+.float-card {
+  position: absolute;
+  background: color-mix(in oklab, var(--surface-2) 92%, transparent);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border-2);
+  border-radius: 14px;
+  padding: 13px 16px;
+  display: flex; align-items: center; gap: 11px;
+  box-shadow: 0 20px 50px -20px rgba(0,0,0,.7);
+  font-size: 13.5px;
+}
+.float-card .ic {
+  width: 34px; height: 34px; border-radius: 9px;
+  display: grid; place-items: center;
+  background: var(--accent-soft); color: var(--accent);
+  flex-shrink: 0;
+}
+.float-card .ic.amber { background: var(--amber-soft); color: var(--amber); }
+.float-card .ic svg { width: 18px; height: 18px; }
+.float-card small { color: var(--text-dim); display: block; font-size: 11.5px; }
+.float-card b { font-family: var(--font-display); font-weight: 700; }
+.float-card--a { top: -7%; right: -3%; animation: floaty 6s var(--ease) infinite alternate; }
+.float-card--b { bottom: -7%; left: -4%; animation: floaty 7s var(--ease) infinite alternate-reverse; }
+@keyframes floaty { to { transform: translateY(-14px); } }
+
+/* hero variants */
+.hero-variant { display: none; }
+[data-hero="1"] .hero-variant--1,
+[data-hero="2"] .hero-variant--2,
+[data-hero="3"] .hero-variant--3 { display: block; }
+
+.hv1 { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: clamp(40px, 6vw, 80px); align-items: center; }
+.hv1__visual { position: relative; }
+
+.hv2 { text-align: center; max-width: 920px; margin-inline: auto; }
+.hv2 .hero__sub { margin-inline: auto; }
+.hv2 .hero__cta, .hv2 .hero__meta { justify-content: center; }
+.hv2 h1 { font-size: clamp(42px, 7.4vw, 92px); }
+.hv2 .spotlight {
+  position: absolute; z-index: 1;
+  top: -10%; left: 50%; transform: translateX(-50%);
+  width: 70vw; height: 70vw; max-width: 900px; max-height: 900px;
+  background: radial-gradient(circle, var(--accent-glow), transparent 60%);
+  filter: blur(40px); opacity: .5; pointer-events: none;
+}
+.hv2 .underline-mark { display: inline-block; position: relative; }
+.hv2 .underline-mark::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 4px; height: 14px;
+  background: var(--accent-soft); border-radius: 2px; z-index: -1;
+}
+
+.hv3 { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 6vw, 72px); align-items: center; }
+.hv3__panel {
+  position: relative;
+  background: linear-gradient(165deg, var(--surface-2), var(--bg-2));
+  border: 1px solid var(--border-2);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: 0 40px 90px -36px rgba(0,0,0,.75);
+  display: grid; gap: 14px;
+}
+.hv3__panel .metric {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 18px 20px;
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  transition: border-color .3s, transform .3s var(--ease);
+}
+.hv3__panel .metric:hover { border-color: var(--accent-line); transform: translateX(4px); }
+.hv3__panel .metric .lbl { color: var(--text-muted); font-size: 14px; }
+.hv3__panel .metric .num { font-family: var(--font-display); font-size: 30px; font-weight: 700; letter-spacing: -.02em; }
+.hv3__panel .metric .num.acc { color: var(--accent); }
+.hv3__panel .metric .num.amber { color: var(--amber); }
+
+/* ---------- 6. Piliers ---------- */
+.promise-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(18px, 2.4vw, 30px); }
+.promise__ic {
+  width: 50px; height: 50px; border-radius: 13px;
+  display: grid; place-items: center;
+  background: var(--accent-soft); border: 1px solid var(--accent-line);
+  color: var(--accent);
+  margin-bottom: 20px;
+}
+.promise__ic svg { width: 23px; height: 23px; }
+.promise h3 { font-size: 20px; margin-bottom: 11px; }
+.promise p { color: var(--text-muted); font-size: 15.5px; }
+
+/* ---------- 7. Fondateurs ---------- */
+.founders { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px, 2.6vw, 30px); }
+.founder {
+  position: relative;
+  background: linear-gradient(180deg, var(--surface), var(--bg-2));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 30px;
+  transition: transform .4s var(--ease), border-color .4s var(--ease), box-shadow .4s var(--ease);
+}
+.founder:hover { transform: translateY(-5px); border-color: var(--border-2); box-shadow: 0 30px 70px -36px rgba(0,0,0,.8); }
+.founder__head { display: flex; align-items: flex-start; gap: 18px; margin-bottom: 24px; }
+.founder__head > div { padding-top: 6px; }
+.founder__av {
+  width: 80px; height: 80px; border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  display: block;
+}
+.founder:nth-child(1) .founder__av { border: 2.5px solid var(--accent-line); box-shadow: 0 0 0 4px var(--accent-soft); }
+.founder:nth-child(2) .founder__av { border: 2.5px solid var(--amber-line); box-shadow: 0 0 0 4px var(--amber-soft); }
+.founder__head h3 { font-size: 22px; }
+.founder__head .role { font-size: 13.5px; color: var(--accent); font-weight: 600; margin-top: 3px; }
+.founder:nth-child(2) .founder__head .role { color: var(--amber); }
+.founder__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 11px; }
+.founder__list li { display: flex; gap: 11px; align-items: flex-start; font-size: 15px; color: var(--text-muted); }
+.founder__list li svg { width: 16px; height: 16px; color: var(--accent); flex-shrink: 0; margin-top: 4px; }
+.founder:nth-child(2) .founder__list li svg { color: var(--amber); }
+.founders__note {
+  grid-column: 1 / -1;
+  margin-top: 6px;
+  padding: 22px 26px;
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-line);
+  font-size: 16px; color: var(--text);
+  display: flex; gap: 14px; align-items: flex-start;
+}
+.founders__note svg { width: 22px; height: 22px; color: var(--accent); flex-shrink: 0; margin-top: 2px; }
+.founders__note b { color: var(--accent); }
+
+/* ---------- 8. Offres ---------- */
+.offers-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 2.4vw, 28px); }
+.offer {
+  position: relative; display: flex; flex-direction: column;
+  background: linear-gradient(180deg, var(--surface), var(--bg-2));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px 30px; overflow: hidden;
+  transition: transform .4s var(--ease), border-color .4s var(--ease), box-shadow .4s var(--ease);
+}
+.offer::before {
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform .5s var(--ease);
+}
+.offer:hover { transform: translateY(-6px); border-color: var(--border-2); box-shadow: 0 30px 70px -34px rgba(0,0,0,.8), 0 0 40px -28px var(--accent-glow); }
+.offer:hover::before { transform: scaleX(1); }
+.offer--featured { border-color: var(--accent-line); }
+.offer--featured::before { transform: scaleX(1); }
+
+.offer-studio {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: clamp(20px, 2.4vw, 28px);
+  background: linear-gradient(135deg, rgba(13,148,136,.08), rgba(239,159,39,.06));
+  border: 1px solid var(--accent-line);
+  border-radius: var(--radius-lg);
+  padding: clamp(24px, 3vw, 36px);
+  position: relative;
+  overflow: hidden;
+}
+.offer-studio::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--teal), var(--amber));
+}
+.offer-studio__left { display: flex; flex-direction: column; }
+.offer-studio__right {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.offer-studio__tier {
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px;
+}
+.offer-studio__tier--pro {
+  border-color: var(--accent-line);
+  background: linear-gradient(180deg, var(--surface), var(--bg-2));
+}
+.offer-studio__tier-name {
+  font-size: 11px; font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--text-dim); margin-bottom: 6px;
+}
+.offer-studio__tier--pro .offer-studio__tier-name { color: var(--accent); }
+.offer-studio__tier-price {
+  font-family: var(--font-display); font-size: 17px; font-weight: 700;
+  color: var(--text); margin-bottom: 14px;
+}
+.offer__tag--studio { color: var(--accent); background: var(--accent-soft); border-color: var(--accent-line); position: static; }
+@media (max-width: 900px) {
+  .offer-studio { grid-template-columns: 1fr; }
+  .offer-studio__right { grid-template-columns: 1fr; }
+}
+
+.offer__num {
+  font-family: var(--font-display); font-size: 13px; font-weight: 700;
+  letter-spacing: .12em; color: var(--text-dim); margin-bottom: 14px;
+}
+.offer__tag {
+  position: absolute; top: 22px; right: 22px;
+  font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+  color: var(--amber); background: var(--amber-soft);
+  border: 1px solid var(--amber-line);
+  padding: 4px 10px; border-radius: 100px;
+}
+.offer__ic {
+  width: 50px; height: 50px; border-radius: 13px;
+  display: grid; place-items: center;
+  background: var(--surface-2); border: 1px solid var(--border-2);
+  color: var(--accent); margin-bottom: 20px;
+}
+.offer__ic svg { width: 24px; height: 24px; }
+.offer h3 { font-size: 23px; margin-bottom: 10px; }
+.offer__desc { color: var(--text-muted); font-size: 15.5px; margin-bottom: 22px; }
+.offer__list { list-style: none; margin: 0 0 26px; padding: 0; display: grid; gap: 12px; }
+.offer__list li { display: flex; gap: 11px; align-items: flex-start; font-size: 15px; color: var(--text); }
+.offer__list li svg { width: 17px; height: 17px; color: var(--accent); flex-shrink: 0; margin-top: 3px; }
+.offer__foot {
+  margin-top: auto; padding-top: 22px;
+  border-top: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.offer__price { font-size: 13px; color: var(--text-dim); }
+.offer__price b {
+  display: block; font-family: var(--font-display); font-size: 21px; font-weight: 700;
+  color: var(--amber); letter-spacing: -.01em;
+}
+
+/* ---------- 9. Méthode ---------- */
+.method { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(18px, 2.4vw, 28px); }
+.mstep {
+  position: relative;
+  background: linear-gradient(180deg, var(--surface), var(--bg-2));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 30px 28px;
+  transition: border-color .3s, transform .3s var(--ease), box-shadow .3s var(--ease);
+}
+.mstep:hover { border-color: var(--accent-line); transform: translateY(-4px); box-shadow: 0 24px 60px -34px rgba(0,0,0,.8); }
+.mstep__top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+.mstep__num {
+  width: 50px; height: 50px; border-radius: 14px;
+  display: grid; place-items: center;
+  background: var(--surface-2); border: 1px solid var(--border-2);
+  font-family: var(--font-display); font-size: 18px; font-weight: 700;
+  color: var(--accent);
+}
+.mstep__when { font-size: 12.5px; font-weight: 600; color: var(--amber); background: var(--amber-soft); border: 1px solid var(--amber-line); padding: 5px 12px; border-radius: 100px; }
+.mstep h3 { font-size: 21px; margin-bottom: 11px; }
+.mstep p { color: var(--text-muted); font-size: 15px; }
+.method-rule {
+  margin-top: clamp(28px, 4vw, 44px);
+  padding: clamp(24px, 3vw, 36px);
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(110% 130% at 0% 0%, var(--accent-soft), transparent 55%),
+    var(--surface);
+  border: 1px solid var(--border-2);
+  display: flex; gap: 20px; align-items: flex-start;
+}
+.method-rule .badge {
+  font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--accent); white-space: nowrap;
+  border: 1px solid var(--accent-line); padding: 6px 12px; border-radius: 100px;
+  margin-top: 4px;
+}
+.method-rule blockquote {
+  margin: 0; font-family: var(--font-display); font-weight: 600;
+  font-size: clamp(18px, 2vw, 24px); line-height: 1.4; letter-spacing: -.01em;
+}
+
+/* ---------- 10. Compétences ---------- */
+.skills { display: grid; grid-template-columns: 1fr; gap: 18px; }
+.skill-group {
+  display: grid; grid-template-columns: 220px 1fr; gap: 28px;
+  align-items: start; padding: 26px 0;
+  border-top: 1px solid var(--border);
+}
+.skill-group:first-child { border-top: none; }
+.skill-group__label { display: flex; align-items: center; gap: 13px; }
+.skill-group__label .ic {
+  width: 40px; height: 40px; border-radius: 11px;
+  display: grid; place-items: center;
+  background: var(--accent-soft); color: var(--accent); flex-shrink: 0;
+}
+.skill-group__label .ic svg { width: 20px; height: 20px; }
+.skill-group__label h3 { font-size: 17px; letter-spacing: -.01em; }
+.tags { display: flex; flex-wrap: wrap; gap: 10px; }
+.tag-chip {
+  font-size: 14px; font-weight: 500;
+  padding: 8px 15px; border-radius: 100px;
+  background: var(--surface); border: 1px solid var(--border);
+  color: var(--text-muted);
+  transition: color .25s, border-color .25s, background .25s, transform .25s var(--ease);
+  cursor: default;
+}
+.tag-chip:hover { color: var(--text); border-color: var(--accent-line); background: var(--accent-soft); transform: translateY(-2px); }
+
+/* ---------- 11. Résultats ---------- */
+.kpi-row {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(16px, 2vw, 24px);
+  margin-bottom: clamp(34px, 4vw, 52px);
+}
+.kpi {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 26px 24px;
+  transition: border-color .3s, transform .3s var(--ease);
+}
+.kpi:hover { border-color: var(--amber-line); transform: translateY(-3px); }
+.kpi strong {
+  display: block; font-family: var(--font-display);
+  font-size: clamp(30px, 3.6vw, 42px); font-weight: 700; letter-spacing: -.02em;
+  color: var(--amber);
+}
+.kpi span { display: block; margin-top: 8px; font-size: 14px; color: var(--text-muted); }
+
+.results { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px, 2.6vw, 28px); }
+.result {
+  background:
+    radial-gradient(120% 100% at 100% 0%, var(--accent-soft), transparent 50%),
+    linear-gradient(180deg, var(--surface), var(--bg-2));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: clamp(26px, 3vw, 36px);
+}
+.result__client { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
+.result__client .dot { width: 38px; height: 38px; border-radius: 50%; background: var(--accent-soft); border: 1px solid var(--accent-line); display: grid; place-items: center; flex-shrink: 0; }
+.result__client .dot svg { width: 19px; height: 19px; color: var(--accent); }
+.result__client .name { font-family: var(--font-display); font-weight: 700; font-size: 16px; }
+.result__client .sec { font-size: 13px; color: var(--text-dim); }
+.result__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+.result__list li { display: flex; gap: 14px; align-items: flex-start; }
+.result__list .ar { color: var(--accent); flex-shrink: 0; margin-top: 2px; }
+.result__list .ar svg { width: 18px; height: 18px; }
+.result__list .txt { font-size: 15.5px; color: var(--text); }
+.result__list .txt b { color: var(--amber); font-weight: 700; }
+
+/* ---------- 12. FAQ ---------- */
+.faq-list { display: grid; gap: 0; border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; }
+.faq-item { border-bottom: 1px solid var(--border); }
+.faq-item:last-child { border-bottom: none; }
+.faq-q {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 24px 28px; cursor: pointer; list-style: none;
+  font-family: var(--font-display); font-weight: 600; font-size: clamp(15px, 1.6vw, 17px);
+  transition: background .2s;
+}
+.faq-q::-webkit-details-marker { display: none; }
+.faq-q:hover { background: var(--surface); }
+.faq-item[open] .faq-q { background: var(--surface); color: var(--accent); }
+.faq-chevron { width: 20px; height: 20px; flex-shrink: 0; transition: transform .3s var(--ease); }
+.faq-item[open] .faq-chevron { transform: rotate(180deg); }
+.faq-a {
+  padding: 0 28px 24px; color: var(--text-muted);
+  font-size: clamp(14.5px, 1.5vw, 16px); line-height: 1.75;
+  border-top: 1px solid var(--border);
+  padding-top: 18px;
+}
+@media (max-width: 600px) {
+  .faq-q { padding: 18px 20px; }
+  .faq-a { padding: 14px 20px 20px; }
+}
+
+/* ---------- 13. CTA final + formulaire ---------- */
+.final-cta {
+  position: relative; overflow: hidden;
+  background: linear-gradient(180deg, var(--bg-2), var(--bg));
+  border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+}
+.final-cta .glow-bed {
+  position: absolute; inset: auto 0 -40% 0; height: 90%;
+  background: radial-gradient(ellipse 50% 100% at 50% 100%, var(--accent-glow), transparent 70%);
+  filter: blur(40px); opacity: .7; pointer-events: none;
+}
+.final-cta__inner { position: relative; z-index: 2; max-width: 860px; margin-inline: auto; text-align: center; }
+.final-cta h2 { font-size: clamp(32px, 5vw, 60px); }
+.final-cta > .wrap > p, .final-cta__inner > p { margin-top: 22px; color: var(--text-muted); font-size: clamp(17px, 1.9vw, 20px); }
+.final-cta .micro { margin-top: 18px; font-size: 14px; color: var(--accent); font-weight: 600; }
+.final-cta .hero__cta { justify-content: center; margin-top: 36px; }
+
+/* Formulaire de contact */
+.contact-form {
+  margin-top: 48px;
+  background: linear-gradient(180deg, var(--surface), var(--bg-2));
+  border: 1px solid var(--border-2);
+  border-radius: var(--radius-lg);
+  padding: clamp(28px, 4vw, 48px);
+  text-align: left;
+}
+.contact-form__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+.contact-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.contact-form__field--full { grid-column: 1 / -1; }
+.contact-form label {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  background: var(--bg-2);
+  border: 1px solid var(--border-2);
+  border-radius: 12px;
+  padding: 14px 18px;
+  font-family: var(--font-body);
+  font-size: 16px; /* 16px minimum — évite le zoom automatique sur iOS */
+  color: var(--text);
+  outline: none;
+  transition: border-color .25s var(--ease), box-shadow .25s var(--ease);
+  width: 100%;
+  box-sizing: border-box;
+  touch-action: manipulation; /* supprime le délai 300ms sur mobile */
+}
+.contact-form select { cursor: pointer; appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239fb1c6' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 16px center; background-size: 18px; padding-right: 44px; }
+.contact-form select option { background: var(--surface); }
+.contact-form textarea { resize: vertical; min-height: 120px; }
+.contact-form input::placeholder,
+.contact-form textarea::placeholder { color: var(--text-dim); }
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  border-color: var(--accent-line);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+.contact-form__submit {
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.contact-form__note {
+  font-size: 13px;
+  color: var(--text-dim);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.contact-form__note svg { width: 15px; height: 15px; color: var(--accent); flex-shrink: 0; }
+.form-success {
+  display: none;
+  text-align: center;
+  padding: 32px;
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+}
+@media (max-width: 600px) {
+  .contact-form__grid { grid-template-columns: 1fr; }
+  .contact-form__field--full { grid-column: 1; }
+  .contact-form__submit { flex-direction: column; align-items: flex-start; }
+}
+
+/* ---------- 13. Footer ---------- */
+.footer {
+  padding-block: 56px 40px;
+  padding-bottom: max(40px, calc(40px + env(safe-area-inset-bottom))); /* notch/barre home iPhone */
+}
+.footer__top {
+  display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between;
+  gap: 30px; padding-bottom: 36px; border-bottom: 1px solid var(--border);
+}
+.footer__brand { max-width: 340px; }
+.footer__brand p { color: var(--text-dim); font-size: 14.5px; margin-top: 16px; }
+.footer__cols { display: flex; gap: clamp(40px, 7vw, 90px); flex-wrap: wrap; }
+.footer__col h4 { font-family: var(--font-body); font-size: 12px; letter-spacing: .13em; text-transform: uppercase; color: var(--text-dim); margin-bottom: 16px; font-weight: 700; }
+.footer__col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 11px; }
+.footer__col a { font-size: 14.5px; color: var(--text-muted); transition: color .25s; }
+.footer__col a:hover { color: var(--accent); }
+.footer__bottom {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px;
+  margin-top: 28px; font-size: 13.5px; color: var(--text-dim);
+}
+
+/* ============================================================
+   AGENTS SVG — Système de personnages animés
+   ============================================================ */
+
+/* Keyframes */
+@keyframes agent-float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-7px); }
+}
+@keyframes agent-enter {
+  from { opacity: 0; transform: scale(0.85) translateY(12px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+@keyframes agent-glow-pulse {
+  0%, 100% { filter: drop-shadow(0 0 0px transparent); }
+  50%       { filter: drop-shadow(0 0 10px rgba(13,148,136,0.5)); }
+}
+@keyframes orbit-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+@keyframes conveyor {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+@keyframes counter-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Base agent */
+.agent-svg {
+  animation: agent-float 4s ease-in-out infinite, agent-enter .6s var(--ease) both;
+  cursor: pointer;
+  transition: transform .3s var(--ease);
+  display: block;
+  flex-shrink: 0;
+}
+.agent-svg:hover { transform: scale(1.08) translateY(-4px) !important; }
+
+/* Délais de lévitation */
+.agent-svg[data-agent="thibault"]    { animation-delay: 0s, 0s; }
+.agent-svg[data-agent="web"]         { animation-delay: .4s, .1s; }
+.agent-svg[data-agent="editorial"]   { animation-delay: .8s, .2s; }
+.agent-svg[data-agent="instagram"]   { animation-delay: 1.2s, .3s; }
+.agent-svg[data-agent="facebook"]    { animation-delay: 1.6s, .4s; }
+.agent-svg[data-agent="linkedin"]    { animation-delay: 2s, .5s; }
+.agent-svg[data-agent="tiktok"]      { animation-delay: .3s, .15s; }
+.agent-svg[data-agent="gmb"]         { animation-delay: .7s, .25s; }
+.agent-svg[data-agent="email"]       { animation-delay: 1.1s, .35s; }
+.agent-svg[data-agent="seo"]         { animation-delay: 1.5s, .45s; }
+.agent-svg[data-agent="meta-ads"]    { animation-delay: 1.9s, .55s; }
+.agent-svg[data-agent="google-ads"]  { animation-delay: 2.3s, .65s; }
+.agent-svg[data-agent="prospect"]    { animation-delay: .6s, .2s; }
+.agent-svg[data-agent="devis"]       { animation-delay: 1.0s, .3s; }
+.agent-svg[data-agent="analytics"]   { animation-delay: 1.4s, .4s; }
+.agent-svg[data-agent="account"]     { animation-delay: 1.8s, .5s; }
+.agent-svg[data-agent="onboard"]     { animation-delay: 2.2s, .6s; }
+.agent-svg[data-agent="finance"]     { animation-delay: .5s, .18s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .agent-svg { animation: none !important; }
+  .orbit-ring { animation: none !important; }
+  .conveyor-track { animation: none !important; }
+}
+
+/* ---- Hero orbital ---- */
+.hero-orbital {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  max-width: 420px;
+  margin: 0 auto;
+}
+.hero-orbital__center {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 3;
+}
+.orbit-ring {
+  position: absolute;
+  top: 50%; left: 50%;
+  border-radius: 50%;
+  border: 1px dashed rgba(13,148,136,0.22);
+  animation: orbit-spin linear infinite;
+}
+.orbit-ring--1 {
+  width: 220px; height: 220px;
+  margin: -110px 0 0 -110px;
+  animation-duration: 40s;
+}
+.orbit-ring--2 {
+  width: 330px; height: 330px;
+  margin: -165px 0 0 -165px;
+  animation-duration: 60s;
+  animation-direction: reverse;
+}
+.orbit-agent {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform-origin: center;
+}
+/* Positions sur orbit-ring--1 (5 agents, 72° chacun) */
+.orbit-ring--1 .orbit-agent:nth-child(1) { transform: rotate(0deg)    translateX(110px) rotate(0deg); }
+.orbit-ring--1 .orbit-agent:nth-child(2) { transform: rotate(72deg)   translateX(110px) rotate(-72deg); }
+.orbit-ring--1 .orbit-agent:nth-child(3) { transform: rotate(144deg)  translateX(110px) rotate(-144deg); }
+.orbit-ring--1 .orbit-agent:nth-child(4) { transform: rotate(216deg)  translateX(110px) rotate(-216deg); }
+.orbit-ring--1 .orbit-agent:nth-child(5) { transform: rotate(288deg)  translateX(110px) rotate(-288deg); }
+/* Positions sur orbit-ring--2 (4 agents, 90°) */
+.orbit-ring--2 .orbit-agent:nth-child(1) { transform: rotate(0deg)    translateX(165px) rotate(0deg); }
+.orbit-ring--2 .orbit-agent:nth-child(2) { transform: rotate(90deg)   translateX(165px) rotate(-90deg); }
+.orbit-ring--2 .orbit-agent:nth-child(3) { transform: rotate(180deg)  translateX(165px) rotate(-180deg); }
+.orbit-ring--2 .orbit-agent:nth-child(4) { transform: rotate(270deg)  translateX(165px) rotate(-270deg); }
+
+/* Counter-rotate pour que les avatars restent droits pendant l'orbite */
+.orbit-ring--1 { --spin: 40s; }
+.orbit-ring--2 { --spin: 60s; }
+.orbit-ring .agent-svg {
+  animation: agent-float 4s ease-in-out infinite;
+  margin: -24px 0 0 -24px; /* centrage autour du point d'orbite */
+}
+
+/* Hero team pill */
+.hero__team-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 8px 16px 8px 8px;
+  border: 1px solid var(--border-2);
+  border-radius: 100px;
+  background: color-mix(in oklab, var(--surface) 70%, transparent);
+  backdrop-filter: blur(8px);
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+.avatar-stack {
+  display: flex;
+  align-items: center;
+}
+.avatar-stack .agent-svg {
+  animation: none;
+  margin-left: -10px;
+}
+.avatar-stack .agent-svg:first-child { margin-left: 0; }
+
+/* ---- Section équipe ---- */
+.section-equipe-stats {
+  display: flex;
+  gap: clamp(20px, 4vw, 48px);
+  margin-bottom: clamp(36px, 5vw, 56px);
+  flex-wrap: wrap;
+}
+.equipe-stat {
+  text-align: center;
+}
+.equipe-stat strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--amber);
+  animation: counter-up .6s var(--ease) both;
+}
+.equipe-stat span {
+  font-size: 13.5px;
+  color: var(--text-dim);
+}
+
+.agents-pole { margin-bottom: clamp(32px, 4vw, 48px); }
+.agents-pole__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border-radius: 100px;
+  margin-bottom: 22px;
+}
+.agents-pole__label--teal  { color: var(--accent); background: var(--accent-soft); border: 1px solid var(--accent-line); }
+.agents-pole__label--amber { color: var(--amber);  background: var(--amber-soft);  border: 1px solid var(--amber-line); }
+.agents-pole__label--mint  { color: #5DCAA5;       background: rgba(93,202,165,.12); border: 1px solid rgba(93,202,165,.3); }
+
+.agents-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: clamp(14px, 2vw, 20px);
+}
+
+.agent-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 22px 16px 18px;
+  background: linear-gradient(180deg, var(--surface), var(--bg-2));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  gap: 10px;
+  cursor: pointer;
+  transition: transform .35s var(--ease), border-color .35s var(--ease), box-shadow .35s var(--ease);
+  animation: agent-enter .6s var(--ease) both;
+}
+.agent-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-line);
+  box-shadow: 0 20px 50px -24px rgba(0,0,0,.7), 0 0 28px -14px rgba(13,148,136,.35);
+}
+.agent-card__name {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+.agent-card__power {
+  font-size: 12px;
+  color: var(--text-dim);
+  line-height: 1.5;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity .3s var(--ease), transform .3s var(--ease);
+}
+.agent-card:hover .agent-card__power {
+  opacity: 1;
+  transform: none;
+}
+.agent-card__pole {
+  display: none; /* label de pôle masqué — déjà fourni par le groupe */
+}
+
+/* Méthode — agents contextuels */
+.mstep { position: relative; }
+.mstep__agents {
+  display: flex;
+  gap: -8px;
+  position: absolute;
+  top: 24px; right: 24px;
+}
+.mstep__agents .agent-svg {
+  margin-left: -8px;
+  animation: agent-float 4s ease-in-out infinite;
+}
+.mstep__agents .agent-svg:first-child { margin-left: 0; }
+
+/* Conveyor CTA */
+.conveyor-wrap {
+  overflow: hidden;
+  width: 100%;
+  margin-bottom: 36px;
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+.conveyor-track {
+  display: flex;
+  gap: 16px;
+  width: max-content;
+  animation: conveyor 28s linear infinite;
+}
+
+/* Fondateur solo */
+.founder-solo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(20px, 2.6vw, 30px);
+}
+.founder--human {
+  background: linear-gradient(180deg, var(--surface), var(--bg-2));
+  border: 1px solid var(--accent-line);
+  border-radius: var(--radius-lg);
+  padding: 30px;
+}
+.founder--agents {
+  background: linear-gradient(180deg, var(--surface), var(--bg-2));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.founder-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 100px;
+  margin-bottom: 14px;
+}
+.founder-badge--human { color: var(--amber); background: var(--amber-soft); border: 1px solid var(--amber-line); }
+.founder-badge--dev   { color: var(--mint); background: rgba(93,202,165,.1); border: 1px solid rgba(93,202,165,.25); }
+.founder-badge--ai    { color: var(--accent); background: var(--accent-soft); border: 1px solid var(--accent-line); }
+.founder--human .founder__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.agents-preview-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.agent-preview-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: border-color .25s;
+}
+.agent-preview-item:hover { border-color: var(--accent-line); }
+.agent-preview-info .name { font-size: 13px; font-weight: 600; color: var(--text); }
+.agent-preview-info .power { font-size: 11.5px; color: var(--text-dim); }
+
+@media (max-width: 900px) {
+  .founder-solo { grid-template-columns: 1fr; }
+  .hero-orbital { max-width: 320px; }
+  .orbit-ring--1 { width: 180px; height: 180px; margin: -90px 0 0 -90px; }
+  .orbit-ring--1 .orbit-agent:nth-child(n) { transform: none; display: none; }
+  .orbit-ring--1 .orbit-agent:nth-child(1) { display: block; transform: rotate(0deg) translateX(90px) rotate(0deg); }
+  .orbit-ring--1 .orbit-agent:nth-child(2) { display: block; transform: rotate(120deg) translateX(90px) rotate(-120deg); }
+  .orbit-ring--1 .orbit-agent:nth-child(3) { display: block; transform: rotate(240deg) translateX(90px) rotate(-240deg); }
+  .orbit-ring--2 { width: 270px; height: 270px; margin: -135px 0 0 -135px; }
+  .orbit-ring--2 .orbit-agent:nth-child(n) { display: none; }
+  .orbit-ring--2 .orbit-agent:nth-child(1) { display: block; transform: rotate(0deg) translateX(135px) rotate(0deg); }
+  .orbit-ring--2 .orbit-agent:nth-child(2) { display: block; transform: rotate(180deg) translateX(135px) rotate(-180deg); }
+}
+@media (max-width: 560px) {
+  .agents-grid { grid-template-columns: repeat(3, 1fr); }
+  .agents-preview-grid { grid-template-columns: 1fr; }
+  .hero__team-pill { font-size: 12.5px; }
+}
+
+/* ---------- 14. Reveal animations ---------- */
+.js [data-reveal] {
+  opacity: 0; transform: translateY(28px);
+  transition: opacity .8s var(--ease), transform .8s var(--ease);
+  transition-delay: var(--d, 0ms);
+  will-change: opacity, transform;
+}
+.js [data-reveal].in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal] { opacity: 1 !important; transform: none !important; }
+  .aurora span, .mock__chart b, .brand__icon-wrap, .float-card { animation: none !important; }
+}
+
+/* ---------- 15. Responsive ---------- */
+@media (max-width: 980px) {
+  .promise-grid { grid-template-columns: 1fr 1fr; }
+  .kpi-row { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 900px) {
+  .nav__links, .nav .btn { display: none; }
+  .nav__toggle { display: inline-flex; }
+  .hv1, .hv3 { grid-template-columns: 1fr; }
+  .hv1__visual, .hv3__visual { order: -1; }
+  .founders, .offers-grid, .method, .results { grid-template-columns: 1fr; }
+  .skill-group { grid-template-columns: 1fr; gap: 16px; }
+  .float-card { display: none; }
+  .method-rule { flex-direction: column; gap: 14px; }
+}
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  .promise-grid, .kpi-row { grid-template-columns: 1fr; }
+  .hero__meta { gap: 20px; }
+  .footer__top { flex-direction: column; }
+}
+
+/* nav drawer (mobile) */
+.drawer {
+  position: fixed; inset: 0; z-index: 200;
+  background: color-mix(in oklab, var(--bg) 92%, transparent);
+  backdrop-filter: blur(14px);
+  display: flex; flex-direction: column; gap: 8px;
+  padding: 90px var(--gutter) var(--gutter);
+  transform: translateY(-100%);
+  transition: transform .5s var(--ease);
+  visibility: hidden;
+}
+.drawer.open { transform: none; visibility: visible; }
+.drawer a {
+  font-family: var(--font-display);
+  font-size: 26px; font-weight: 600;
+  padding: 14px 0; border-bottom: 1px solid var(--border);
+}
+.drawer .btn { margin-top: 20px; }
+.drawer__close {
+  position: absolute; top: 22px; right: var(--gutter);
+  width: 44px; height: 44px; border-radius: 10px;
+  background: none; border: 1px solid var(--border-2); color: var(--text);
+  cursor: pointer; display: grid; place-items: center;
+}
+</style>
+</head>
+<body>
+
+<!-- Skip link accessibilité — navigation clavier -->
+<a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+<!-- ============================================================ BANDEAU TOP ============================================================ -->
+<div class="topbar" id="topbar">
+  <div class="topbar__inner">
+    <span class="topbar__text"><strong>Diagnostic Digital 360° offert</strong> — on analyse votre présence et vos 3 priorités, sans engagement.</span>
+    <a class="topbar__cta" href="#contact">
+      Je réserve
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+    <button class="topbar__close" id="topbarClose" aria-label="Fermer le bandeau">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+</div>
+<button class="topbar-restore" id="topbarRestore" aria-label="Afficher le bandeau">▲ Offre</button>
+
+<!-- ============================================================ HEADER ============================================================ -->
+<header class="header" id="header">
+  <div class="wrap header__inner">
+    <a class="brand" href="#top" aria-label="Lumi — accueil">
+      <div class="brand__icon-wrap">
+        <div class="brand__icon-inner">
+          <svg class="brand__mark" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="5" y="3" width="3.2" height="12" rx="1" fill="#0D9488"/>
+            <rect x="5" y="12.2" width="10" height="2.8" rx="1" fill="#0D9488"/>
+          </svg>
+        </div>
+      </div>
+      <div class="brand__text">
+        <span class="brand__wordmark">LUMI</span>
+        <span class="brand__tagline">Stratégie digitale</span>
+      </div>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <ul class="nav__links">
+        <li><a href="#top">Accueil</a></li>
+        <li><a href="#equipe">L'équipe</a></li>
+        <li><a href="#offres">Nos offres</a></li>
+        <li><a href="#methode">Méthode</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a class="btn btn--primary" href="#contact">
+        Réserver un appel
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="drawer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<nav class="drawer" id="drawer" aria-label="Navigation mobile" aria-hidden="true">
+  <button class="drawer__close" id="drawerClose" aria-label="Fermer le menu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <a href="#top" data-close>Accueil</a>
+  <a href="#equipe" data-close>L'équipe</a>
+  <a href="#offres" data-close>Nos offres</a>
+  <a href="#methode" data-close>Méthode</a>
+  <a href="#faq" data-close>FAQ</a>
+  <a class="btn btn--primary" href="#contact" data-close>Réserver un appel</a>
+</nav>
+
+<main id="top" aria-label="Contenu principal">
+<a id="main-content" tabindex="-1" aria-hidden="true" style="position:absolute;top:0"></a>
+
+<!-- ============================================================ HERO ============================================================ -->
+<section class="hero" data-screen-label="Hero">
+  <div class="aurora" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <div class="wrap hero__inner">
+
+    <!-- Variante 1 — Aurora split -->
+    <div class="hero-variant hero-variant--1">
+      <div class="hv1">
+        <div class="hv1__copy">
+          <span class="badge-pill" data-reveal><span class="tag">Lumi</span> Cabinet de conseil opérationnel</span>
+          <h1 data-reveal style="--d:80ms">Le partenaire digital qui conseille <span class="glow">et exécute.</span></h1>
+          <p class="hero__sub" data-reveal style="--d:160ms">Stratégie digitale, développement web et automatisation IA. Un seul interlocuteur, de l'idée au résultat mesurable — sans sous-traitance, sans intermédiaire.</p>
+          <div class="hero__team-pill" data-reveal style="--d:200ms">
+            <div class="avatar-stack">
+              <svg class="agent-svg" data-agent="web" width="48" height="48" viewBox="0 0 48 48" fill="none" aria-label="Agent Dev Web" style="z-index:5">
+                <defs><linearGradient id="gb-web-sm" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+                <rect width="48" height="48" rx="14" fill="url(#gb-web-sm)"/>
+                <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#0B1120"/>
+                <g transform="translate(12 12)" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                  <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+                </g>
+              </svg>
+              <svg class="agent-svg" data-agent="editorial" width="48" height="48" viewBox="0 0 48 48" fill="none" aria-label="Agent Éditorial" style="z-index:4">
+                <defs><linearGradient id="gb-ed-sm" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+                <rect width="48" height="48" rx="14" fill="url(#gb-ed-sm)"/>
+                <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#0B1120"/>
+                <g transform="translate(12 12)" stroke="#5DCAA5" stroke-width="1.8" stroke-linecap="round" fill="none">
+                  <line x1="3" y1="5" x2="21" y2="5"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="19" x2="15" y2="19"/>
+                </g>
+              </svg>
+              <svg class="agent-svg" data-agent="seo" width="48" height="48" viewBox="0 0 48 48" fill="none" aria-label="Agent SEO" style="z-index:3">
+                <defs><linearGradient id="gb-seo-sm" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+                <rect width="48" height="48" rx="14" fill="url(#gb-seo-sm)"/>
+                <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#0B1120"/>
+                <g transform="translate(12 12)" stroke="#5DCAA5" stroke-width="1.8" stroke-linecap="round" fill="none">
+                  <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                </g>
+              </svg>
+              <svg class="agent-svg" data-agent="analytics" width="48" height="48" viewBox="0 0 48 48" fill="none" aria-label="Agent Analytics" style="z-index:2">
+                <defs><linearGradient id="gb-ana-sm" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+                <rect width="48" height="48" rx="14" fill="url(#gb-ana-sm)"/>
+                <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#0B1120"/>
+                <g transform="translate(12 12)" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" fill="none">
+                  <line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>
+                </g>
+              </svg>
+              <svg class="agent-svg" data-agent="account" width="48" height="48" viewBox="0 0 48 48" fill="none" aria-label="Agent Account" style="z-index:1">
+                <defs><linearGradient id="gb-acc-sm" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+                <rect width="48" height="48" rx="14" fill="url(#gb-acc-sm)"/>
+                <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#0B1120"/>
+                <g transform="translate(12 12)" stroke="#5DCAA5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </g>
+              </svg>
+            </div>
+            <span>Stratégie · Exécution · Résultats</span>
+          </div>
+          <div class="hero__cta" data-reveal style="--d:280ms">
+            <a class="btn btn--primary btn--lg" href="#offres">Découvrir nos offres
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--ghost btn--lg" href="#methode">Notre méthode</a>
+          </div>
+          <div class="hero__meta" data-reveal style="--d:320ms">
+            <div class="stat"><strong>×3</strong><span>la vitesse d'exécution vs une agence</span></div>
+            <div class="stat"><strong>2–4 sem.</strong><span>de l'idée au site en ligne</span></div>
+            <div class="stat"><strong>dès 490€</strong><span>présence digitale complète / mois</span></div>
+          </div>
+        </div>
+        <div class="hv1__visual" data-reveal style="--d:160ms" data-parallax="0.06">
+          <!-- Composition orbitale — Thibault au centre, agents en orbite -->
+          <div class="hero-orbital">
+            <!-- Anneau 1 — 5 agents -->
+            <div class="orbit-ring orbit-ring--1">
+              <div class="orbit-agent">
+                <svg class="agent-svg" data-agent="web" width="48" height="48" viewBox="0 0 48 48" fill="none" aria-label="Agent Dev Web">
+                  <defs><linearGradient id="gb-web" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+                  <rect width="48" height="48" rx="14" fill="url(#gb-web)"/>
+                  <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#0B1120"/>
+                  <g transform="translate(12 12)" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                    <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="orbit-agent">
+                <svg class="agent-svg" data-agent="editorial" width="48" height="48" viewBox="0 0 48 48" fill="none" aria-label="Agent Éditorial">
+                  <defs><linearGradient id="gb-ed" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+                  <rect width="48" height="48" rx="14" fill="url(#gb-ed)"/>
+                  <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#0B1120"/>
+                  <g transform="translate(12 12)" stroke="#5DCAA5" stroke-width="1.8" stroke-linecap="round" fill="none">
+                    <line x1="3" y1="5" x2="21" y2="5"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="19" x2="15" y2="19"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="orbit-agent">
+                <svg class="agent-svg" data-agent="instagram" width="48" height="48" viewBox="0 0 48 48" fill="none" aria-label="Agent Instagram">
+                  <defs><linearGradient id="gb-ig" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+                  <rect width="48" height="48" rx="14" fill="url(#gb-ig)"/>
+                  <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#0B1120"/>
+                  <g transform="translate(12 12)" stroke="#E1306C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="orbit-agent">
+                <svg class="agent-svg" data-agent="linkedin" width="48" height="48" viewBox="0 0 48 48" fill="none" aria-label="Agent LinkedIn">
+                  <defs><linearGradient id="gb-li" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+                  <rect width="48" height="48" rx="14" fill="url(#gb-li)"/>
+                  <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#0B1120"/>
+                  <g transform="translate(12 12)" stroke="#0A66C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="orbit-agent">
+                <svg class="agent-svg" data-agent="seo" width="48" height="48" viewBox="0 0 48 48" fill="none" aria-label="Agent SEO">
+                  <defs><linearGradient id="gb-seo" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+                  <rect width="48" height="48" rx="14" fill="url(#gb-seo)"/>
+                  <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#0B1120"/>
+                  <g transform="translate(12 12)" stroke="#5DCAA5" stroke-width="1.8" stroke-linecap="round" fill="none">
+                    <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Anneau 2 — 4 agents -->
+            <div class="orbit-ring orbit-ring--2">
+              <div class="orbit-agent">
+                <svg class="agent-svg" data-agent="analytics" width="48" height="48" viewBox="0 0 48 48" fill="none" aria-label="Agent Analytics">
+                  <defs><linearGradient id="gb-anl" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+                  <rect width="48" height="48" rx="14" fill="url(#gb-anl)"/>
+                  <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#0B1120"/>
+                  <g transform="translate(12 12)" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" fill="none">
+                    <line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="orbit-agent">
+                <svg class="agent-svg" data-agent="gmb" width="48" height="48" viewBox="0 0 48 48" fill="none" aria-label="Agent Google Maps">
+                  <defs><linearGradient id="gb-gmb" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+                  <rect width="48" height="48" rx="14" fill="url(#gb-gmb)"/>
+                  <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#0B1120"/>
+                  <g transform="translate(12 12)" stroke="#EF9F27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="orbit-agent">
+                <svg class="agent-svg" data-agent="meta-ads" width="48" height="48" viewBox="0 0 48 48" fill="none" aria-label="Agent Meta Ads">
+                  <defs><linearGradient id="gb-ma" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+                  <rect width="48" height="48" rx="14" fill="url(#gb-ma)"/>
+                  <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#0B1120"/>
+                  <g transform="translate(12 12)" stroke="#EF9F27" stroke-width="1.8" stroke-linecap="round" fill="none">
+                    <circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="orbit-agent">
+                <svg class="agent-svg" data-agent="account" width="48" height="48" viewBox="0 0 48 48" fill="none" aria-label="Agent Account Manager">
+                  <defs><linearGradient id="gb-acm" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+                  <rect width="48" height="48" rx="14" fill="url(#gb-acm)"/>
+                  <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#0B1120"/>
+                  <g transform="translate(12 12)" stroke="#5DCAA5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Centre — Thibault -->
+            <div class="hero-orbital__center">
+              <svg class="agent-svg" data-agent="thibault" width="96" height="96" viewBox="0 0 96 96" fill="none" aria-label="Thibault — Fondateur">
+                <defs>
+                  <linearGradient id="gb-thibault" x1="0" y1="0" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+                    <stop offset="0" stop-color="#EF9F27"/>
+                    <stop offset="1" stop-color="#0D9488"/>
+                  </linearGradient>
+                </defs>
+                <rect width="96" height="96" rx="22" fill="url(#gb-thibault)"/>
+                <rect x="2.5" y="2.5" width="91" height="91" rx="20" fill="#0B1120"/>
+                <circle cx="48" cy="48" r="30" stroke="#EF9F27" stroke-width="1" stroke-dasharray="5 3" opacity=".3"/>
+                <text x="48" y="57" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="30" font-weight="800" fill="#EF9F27" text-anchor="middle">T</text>
+                <rect x="22" y="70" width="52" height="16" rx="8" fill="#EF9F27" opacity=".13"/>
+                <text x="48" y="82" font-family="Inter,sans-serif" font-size="7" font-weight="700" fill="#EF9F27" text-anchor="middle" letter-spacing="1" opacity=".85">FONDATEUR</text>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Float cards conservées -->
+          <div class="float-card float-card--a">
+            <span class="ic amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 7v5l3 3"/></svg></span>
+            <span><small>Disponibilité</small><b>24 h / 24 — 7 j / 7</b></span>
+          </div>
+          <div class="float-card float-card--b">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+            <span><small>Propulsé par l'IA</small><b>30 modules intégrés</b></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================ PILIERS ============================================================ -->
+<section class="section section--tight" id="piliers">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Ce qui nous rend uniques</span>
+      <h2>Conseil et exécution, dans le même cabinet.</h2>
+      <p>Ni grande agence trop chère, ni freelance mono-discipline. Lumi occupe l'espace précis entre les deux.</p>
+    </div>
+    <div class="promise-grid">
+      <div class="promise" data-reveal>
+        <div class="promise__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="0.6" fill="currentColor"/></svg></div>
+        <h3>Business-first</h3>
+        <p>Chaque action est liée à un objectif commercial mesurable. Pas de contenu décoratif.</p>
+      </div>
+      <div class="promise" data-reveal style="--d:100ms">
+        <div class="promise__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.4 5.6L20 11l-5.6 2.4L12 19l-2.4-5.6L4 11l5.6-2.4z"/></svg></div>
+        <h3>Conseil + exécution</h3>
+        <p>On ne fait pas que recommander — on livre. De la stratégie jusqu'à la mise en ligne.</p>
+      </div>
+      <div class="promise" data-reveal style="--d:200ms">
+        <div class="promise__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div>
+        <h3>Accessible TPE/PME</h3>
+        <p>Des offres pensées pour les budgets de petites structures, sans compromis sur la qualité.</p>
+      </div>
+      <div class="promise" data-reveal style="--d:300ms">
+        <div class="promise__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.7L3 16M3 21v-5h5"/></svg></div>
+        <h3>Récurrence</h3>
+        <p>Le modèle retainer crée une relation long terme. Un partenaire, pas une prestation jetable.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ FONDATEURS ============================================================ -->
+<section class="section section--tight" id="fondateurs">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Qui sommes-nous</span>
+      <h2>Stratégie &amp; dev web. La puissance de l'IA.</h2>
+      <p>Thibault cadre la stratégie. Yaniss développe. L'IA exécute à grande échelle. Vous récoltez les résultats.</p>
+    </div>
+    <div class="founder-solo">
+      <!-- Colonne gauche : Thibault -->
+      <div class="founder--human" data-reveal>
+        <span class="founder-badge founder-badge--human">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          Stratégie &amp; Business
+        </span>
+        <div class="founder__head">
+          <!-- Thibault lg 96px -->
+          <svg class="agent-svg" data-agent="thibault" width="96" height="96" viewBox="0 0 96 96" fill="none" aria-label="Thibault — Fondateur" style="flex-shrink:0">
+            <defs>
+              <linearGradient id="gb-thibault-f" x1="0" y1="0" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#EF9F27"/>
+                <stop offset="1" stop-color="#0D9488"/>
+              </linearGradient>
+            </defs>
+            <rect width="96" height="96" rx="22" fill="url(#gb-thibault-f)"/>
+            <rect x="2.5" y="2.5" width="91" height="91" rx="20" fill="#0B1120"/>
+            <circle cx="48" cy="48" r="30" stroke="#EF9F27" stroke-width="1" stroke-dasharray="5 3" opacity=".3"/>
+            <text x="48" y="57" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="30" font-weight="800" fill="#EF9F27" text-anchor="middle">T</text>
+            <rect x="22" y="70" width="52" height="16" rx="8" fill="#EF9F27" opacity=".13"/>
+            <text x="48" y="82" font-family="Inter,sans-serif" font-size="7" font-weight="700" fill="#EF9F27" text-anchor="middle" letter-spacing="1" opacity=".85">FONDATEUR</text>
+          </svg>
+          <div style="padding-top:6px">
+            <h3>Thibault</h3>
+            <div class="role" style="color:var(--amber)">Stratégie · Business Dev · Marketing</div>
+          </div>
+        </div>
+        <ul class="founder__list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Stratégie digitale &amp; go-to-market TPE/PME</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Business development &amp; closing commercial</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Objectifs, indicateurs &amp; plan de croissance</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Création de contenu &amp; copywriting conversion</li>
+        </ul>
+      </div>
+
+      <!-- Colonne droite : Yaniss -->
+      <div class="founder--human" data-reveal style="--d:120ms;border-color:rgba(93,202,165,.3)">
+        <span class="founder-badge founder-badge--dev">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          Expert Dev Web
+        </span>
+        <div class="founder__head">
+          <!-- Yaniss 96px -->
+          <svg class="agent-svg" data-agent="yaniss" width="96" height="96" viewBox="0 0 96 96" fill="none" aria-label="Yaniss — Expert Dev Web" style="flex-shrink:0">
+            <defs>
+              <linearGradient id="gb-yaniss-f" x1="0" y1="0" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#0D9488"/>
+                <stop offset="1" stop-color="#5DCAA5"/>
+              </linearGradient>
+            </defs>
+            <rect width="96" height="96" rx="22" fill="url(#gb-yaniss-f)"/>
+            <rect x="2.5" y="2.5" width="91" height="91" rx="20" fill="#0B1120"/>
+            <circle cx="48" cy="48" r="30" stroke="#5DCAA5" stroke-width="1" stroke-dasharray="5 3" opacity=".3"/>
+            <text x="48" y="57" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="30" font-weight="800" fill="#5DCAA5" text-anchor="middle">Y</text>
+            <rect x="22" y="70" width="52" height="16" rx="8" fill="#5DCAA5" opacity=".13"/>
+            <text x="48" y="82" font-family="Inter,sans-serif" font-size="7" font-weight="700" fill="#5DCAA5" text-anchor="middle" letter-spacing="1" opacity=".85">DEV WEB</text>
+          </svg>
+          <div style="padding-top:6px">
+            <h3>Yaniss</h3>
+            <div class="role" style="color:var(--mint)">Dev Web · Architecture · Intégration IA</div>
+          </div>
+        </div>
+        <ul class="founder__list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Expert développement web frontend &amp; fullstack</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Architecture web &amp; optimisation performance</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Intégration API, Claude API &amp; automatisation N8N</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Sites sur-mesure haute qualité, mobile-first</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ ÉQUIPE ============================================================ -->
+<section class="section" id="equipe">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">L'équipe Lumi</span>
+      <h2>30 modules IA. Au service de votre croissance.</h2>
+      <p>Chaque client Lumi bénéficie d'une équipe IA complète activée sur sa stratégie. Pas de sous-traitance. Pas d'intermédiaire. Deux experts humains, trente modules IA.</p>
+    </div>
+
+    <!-- Compteurs animés -->
+    <div class="section-equipe-stats" data-reveal>
+      <div class="equipe-stat">
+        <strong data-counter="30" data-suffix="">30</strong>
+        <span>agents actifs</span>
+      </div>
+      <div class="equipe-stat">
+        <strong data-counter="24" data-suffix="h">24h</strong>
+        <span>disponibilité continue</span>
+      </div>
+      <div class="equipe-stat">
+        <strong data-counter="3" data-suffix="">3</strong>
+        <span>pôles d'expertise</span>
+      </div>
+    </div>
+
+    <!-- Pôle Clients -->
+    <div class="agents-pole" data-reveal>
+      <div class="agents-pole__label agents-pole__label--teal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M21 11.5a8.38 8.38 0 0 1-9 8.5 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.2A8.5 8.5 0 0 1 12 3a8.38 8.38 0 0 1 9 8.5z"/></svg>
+        Pôle Clients
+      </div>
+      <div class="agents-grid">
+
+        <!-- Dev Web -->
+        <article class="agent-card" aria-label="Dev Web — Construit des sites qui convertissent pendant que tu dors.">
+          <svg class="agent-svg" data-agent="web" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <defs><linearGradient id="ag-web" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="80" height="80" rx="18" fill="url(#ag-web)"/>
+            <rect x="2" y="2" width="76" height="76" rx="17" fill="#0B1120"/>
+            <g transform="translate(28 28)" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+            </g>
+          </svg>
+          <div class="agent-card__name">Dev Web</div>
+          <div class="agent-card__power">Construit des sites qui convertissent pendant que tu dors.</div>
+        </article>
+
+        <!-- Éditorial -->
+        <article class="agent-card" aria-label="Éditorial — Pense à 3 mois d'avance. Toujours.">
+          <svg class="agent-svg" data-agent="editorial" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <defs><linearGradient id="ag-ed" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="80" height="80" rx="18" fill="url(#ag-ed)"/>
+            <rect x="2" y="2" width="76" height="76" rx="17" fill="#0B1120"/>
+            <g transform="translate(28 28)" stroke="#5DCAA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <line x1="3" y1="5" x2="21" y2="5"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="19" x2="15" y2="19"/>
+            </g>
+          </svg>
+          <div class="agent-card__name">Éditorial</div>
+          <div class="agent-card__power">Pense à 3 mois d'avance. Toujours.</div>
+        </article>
+
+        <!-- Instagram -->
+        <article class="agent-card" aria-label="Instagram — Postée à 8h02. Déjà 47 likes.">
+          <svg class="agent-svg" data-agent="instagram" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <defs><linearGradient id="ag-ig" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="80" height="80" rx="18" fill="url(#ag-ig)"/>
+            <rect x="2" y="2" width="76" height="76" rx="17" fill="#0B1120"/>
+            <g transform="translate(28 28)" stroke="#5DCAA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/>
+            </g>
+          </svg>
+          <div class="agent-card__name">Instagram</div>
+          <div class="agent-card__power">Postée à 8h02. Déjà 47 likes.</div>
+        </article>
+
+        <!-- Facebook -->
+        <article class="agent-card" aria-label="Facebook — Le seul à avoir compris l'algorithme.">
+          <svg class="agent-svg" data-agent="facebook" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <defs><linearGradient id="ag-fb" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="80" height="80" rx="18" fill="url(#ag-fb)"/>
+            <rect x="2" y="2" width="76" height="76" rx="17" fill="#0B1120"/>
+            <g transform="translate(28 28)" stroke="#5DCAA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/>
+            </g>
+          </svg>
+          <div class="agent-card__name">Facebook</div>
+          <div class="agent-card__power">Le seul à avoir compris l'algorithme.</div>
+        </article>
+
+        <!-- LinkedIn -->
+        <article class="agent-card" aria-label="LinkedIn — Transforme tes dirigeants en thought leaders.">
+          <svg class="agent-svg" data-agent="linkedin" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <defs><linearGradient id="ag-li" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="80" height="80" rx="18" fill="url(#ag-li)"/>
+            <rect x="2" y="2" width="76" height="76" rx="17" fill="#0B1120"/>
+            <g transform="translate(28 28)" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+            </g>
+          </svg>
+          <div class="agent-card__name">LinkedIn</div>
+          <div class="agent-card__power">Transforme tes dirigeants en thought leaders.</div>
+        </article>
+
+        <!-- TikTok -->
+        <article class="agent-card" aria-label="TikTok — Dans la tendance avant qu'elle soit tendance.">
+          <svg class="agent-svg" data-agent="tiktok" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <defs><linearGradient id="ag-tt" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="80" height="80" rx="18" fill="url(#ag-tt)"/>
+            <rect x="2" y="2" width="76" height="76" rx="17" fill="#0B1120"/>
+            <g transform="translate(28 28)" stroke="#5DCAA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>
+            </g>
+          </svg>
+          <div class="agent-card__name">TikTok</div>
+          <div class="agent-card__power">Dans la tendance avant qu'elle soit tendance.</div>
+        </article>
+
+        <!-- Google Maps -->
+        <article class="agent-card" aria-label="Google Maps — Maître des étoiles Google. 5/5.">
+          <svg class="agent-svg" data-agent="gmb" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <defs><linearGradient id="ag-gmb" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="80" height="80" rx="18" fill="url(#ag-gmb)"/>
+            <rect x="2" y="2" width="76" height="76" rx="17" fill="#0B1120"/>
+            <g transform="translate(28 28)" stroke="#EF9F27" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+            </g>
+          </svg>
+          <div class="agent-card__name">Google Maps</div>
+          <div class="agent-card__power">Maître des étoiles Google. 5/5.</div>
+        </article>
+
+        <!-- Email Mkt -->
+        <article class="agent-card" aria-label="Email Mkt — Ses emails n'atterrissent jamais en spam.">
+          <svg class="agent-svg" data-agent="email" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <defs><linearGradient id="ag-em" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="80" height="80" rx="18" fill="url(#ag-em)"/>
+            <rect x="2" y="2" width="76" height="76" rx="17" fill="#0B1120"/>
+            <g transform="translate(28 28)" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+            </g>
+          </svg>
+          <div class="agent-card__name">Email Mkt</div>
+          <div class="agent-card__power">Ses emails n'atterrissent jamais en spam.</div>
+        </article>
+
+        <!-- SEO -->
+        <article class="agent-card" aria-label="SEO — Parle Google couramment. Sans accent.">
+          <svg class="agent-svg" data-agent="seo" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <defs><linearGradient id="ag-seo" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="80" height="80" rx="18" fill="url(#ag-seo)"/>
+            <rect x="2" y="2" width="76" height="76" rx="17" fill="#0B1120"/>
+            <g transform="translate(28 28)" stroke="#5DCAA5" stroke-width="2" stroke-linecap="round" fill="none">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </g>
+          </svg>
+          <div class="agent-card__name">SEO</div>
+          <div class="agent-card__power">Parle Google couramment. Sans accent.</div>
+        </article>
+
+        <!-- Meta Ads -->
+        <article class="agent-card" aria-label="Meta Ads — Chaque euro dépensé, fructifié x3.">
+          <svg class="agent-svg" data-agent="meta-ads" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <defs><linearGradient id="ag-ma" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="80" height="80" rx="18" fill="url(#ag-ma)"/>
+            <rect x="2" y="2" width="76" height="76" rx="17" fill="#0B1120"/>
+            <g transform="translate(28 28)" stroke="#0D9488" stroke-width="2" stroke-linecap="round" fill="none">
+              <circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>
+            </g>
+          </svg>
+          <div class="agent-card__name">Meta Ads</div>
+          <div class="agent-card__power">Chaque euro dépensé, fructifié x3.</div>
+        </article>
+
+        <!-- Google Ads -->
+        <article class="agent-card" aria-label="Google Ads — Position 1. Sans discussion.">
+          <svg class="agent-svg" data-agent="google-ads" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <defs><linearGradient id="ag-ga" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="80" height="80" rx="18" fill="url(#ag-ga)"/>
+            <rect x="2" y="2" width="76" height="76" rx="17" fill="#0B1120"/>
+            <g transform="translate(28 28)" stroke="#EF9F27" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/>
+            </g>
+          </svg>
+          <div class="agent-card__name">Google Ads</div>
+          <div class="agent-card__power">Position 1. Sans discussion.</div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- Pôle Commercial -->
+    <div class="agents-pole" data-reveal style="--d:80ms">
+      <div class="agents-pole__label agents-pole__label--amber">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        Pôle Commercial
+      </div>
+      <div class="agents-grid">
+
+        <!-- Prospection -->
+        <article class="agent-card" aria-label="Prospection — Trouve tes clients avant qu'ils le sachent.">
+          <svg class="agent-svg" data-agent="prospect" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <defs><linearGradient id="ag-pr" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="80" height="80" rx="18" fill="url(#ag-pr)"/>
+            <rect x="2" y="2" width="76" height="76" rx="17" fill="#0B1120"/>
+            <g transform="translate(28 28)" stroke="#5DCAA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </g>
+          </svg>
+          <div class="agent-card__name">Prospection</div>
+          <div class="agent-card__power">Trouve tes clients avant qu'ils le sachent.</div>
+        </article>
+
+        <!-- Devis -->
+        <article class="agent-card" aria-label="Devis — Brief → proposition en 10 minutes.">
+          <svg class="agent-svg" data-agent="devis" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <defs><linearGradient id="ag-dv" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="80" height="80" rx="18" fill="url(#ag-dv)"/>
+            <rect x="2" y="2" width="76" height="76" rx="17" fill="#0B1120"/>
+            <g transform="translate(28 28)" stroke="#EF9F27" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+            </g>
+          </svg>
+          <div class="agent-card__name">Devis</div>
+          <div class="agent-card__power">Brief → proposition en 10 minutes.</div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- Pôle Opérations -->
+    <div class="agents-pole" data-reveal style="--d:160ms">
+      <div class="agents-pole__label agents-pole__label--mint">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        Pôle Opérations
+      </div>
+      <div class="agents-grid">
+
+        <!-- Analytics -->
+        <article class="agent-card" aria-label="Analytics — Les chiffres n'ont aucun secret pour lui.">
+          <svg class="agent-svg" data-agent="analytics" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <defs><linearGradient id="ag-anl" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="80" height="80" rx="18" fill="url(#ag-anl)"/>
+            <rect x="2" y="2" width="76" height="76" rx="17" fill="#0B1120"/>
+            <g transform="translate(28 28)" stroke="#0D9488" stroke-width="2" stroke-linecap="round" fill="none">
+              <line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>
+            </g>
+          </svg>
+          <div class="agent-card__name">Analytics</div>
+          <div class="agent-card__power">Les chiffres n'ont aucun secret pour lui.</div>
+        </article>
+
+        <!-- Account -->
+        <article class="agent-card" aria-label="Account Mgr — Tes clients restent. C'est son obsession.">
+          <svg class="agent-svg" data-agent="account" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <defs><linearGradient id="ag-acm" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="80" height="80" rx="18" fill="url(#ag-acm)"/>
+            <rect x="2" y="2" width="76" height="76" rx="17" fill="#0B1120"/>
+            <g transform="translate(28 28)" stroke="#5DCAA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </g>
+          </svg>
+          <div class="agent-card__name">Account Mgr</div>
+          <div class="agent-card__power">Tes clients restent. C'est son obsession.</div>
+        </article>
+
+        <!-- Onboarding -->
+        <article class="agent-card" aria-label="Onboarding — Premier jour parfait. À chaque mission.">
+          <svg class="agent-svg" data-agent="onboard" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <defs><linearGradient id="ag-ob" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="80" height="80" rx="18" fill="url(#ag-ob)"/>
+            <rect x="2" y="2" width="76" height="76" rx="17" fill="#0B1120"/>
+            <g transform="translate(28 28)" stroke="#EF9F27" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+            </g>
+          </svg>
+          <div class="agent-card__name">Onboarding</div>
+          <div class="agent-card__power">Premier jour parfait. À chaque mission.</div>
+        </article>
+
+        <!-- Finance -->
+        <article class="agent-card" aria-label="Finance — Surveille le MRR comme d'autres comptent leurs pas.">
+          <svg class="agent-svg" data-agent="finance" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <defs><linearGradient id="ag-fin" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="80" height="80" rx="18" fill="url(#ag-fin)"/>
+            <rect x="2" y="2" width="76" height="76" rx="17" fill="#0B1120"/>
+            <g transform="translate(28 28)" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+            </g>
+          </svg>
+          <div class="agent-card__name">Finance</div>
+          <div class="agent-card__power">Surveille le MRR comme d'autres comptent leurs pas.</div>
+        </article>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================ OFFRES ============================================================ -->
+<section class="section" id="offres">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Nos offres</span>
+      <h2>Un pack adapté à chaque étape de croissance.</h2>
+      <p>Engagement 6 mois minimum · Préavis 30 jours · Vous êtes propriétaire de tous vos livrables</p>
+    </div>
+    <!-- Pack Studio -->
+    <div class="offer-studio" data-reveal style="margin-top:clamp(16px,2vw,24px)">
+      <div class="offer-studio__left">
+        <span class="offer__tag offer__tag--studio">Premium · IA-powered</span>
+        <div class="offer__ic" style="margin-top:16px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.4 5.6L20 11l-5.6 2.4L12 19l-2.4-5.6L4 11l5.6-2.4z"/></svg></div>
+        <h3 style="margin-top:12px;font-size:clamp(20px,2.2vw,26px)">Pack Studio</h3>
+        <p class="offer__desc">Tunnel de vente complet, propulsé par l'IA — pour les entreprises qui veulent aller vite et dominer leur marché.</p>
+        <div class="offer__foot" style="margin-top:20px">
+          <span class="offer__price">Setup fee · 6 mois min.<b>dès 2 500 €/mois</b></span>
+          <a class="btn btn--primary" href="#contact">Demander un devis<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <div class="offer-studio__right">
+        <div class="offer-studio__tier">
+          <div class="offer-studio__tier-name">Starter</div>
+          <div class="offer-studio__tier-price">2 500 €/mois</div>
+          <ul class="offer__list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Facebook · Instagram · TikTok — 12 posts/mois</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Landing page optimisée conversion</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Tunnel email 3 étapes + rapport mensuel</li>
+          </ul>
+        </div>
+        <div class="offer-studio__tier offer-studio__tier--pro">
+          <div class="offer-studio__tier-name">Pro</div>
+          <div class="offer-studio__tier-price">3 500 €/mois</div>
+          <ul class="offer__list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Facebook · Instagram · TikTok — 20 posts/mois</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Site complet + 1 campagne pub + SEO local</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Tunnel email 5 étapes + rapport avancé</li>
+          </ul>
+        </div>
+        <div class="offer-studio__tier">
+          <div class="offer-studio__tier-name">Full</div>
+          <div class="offer-studio__tier-price">4 800 €/mois</div>
+          <ul class="offer__list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Facebook · Instagram · TikTok — 28 posts/mois</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Multi-canal pub + IA intégrée (chatbot + N8N)</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>SEO national + tunnel avancé + réactivité 4 h</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Offres complémentaires -->
+    <div class="offers-addon" data-reveal style="margin-top:clamp(24px,3vw,40px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.5vw,20px)">
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:24px 28px;display:flex;align-items:center;gap:20px">
+        <div style="flex-shrink:0;width:44px;height:44px;border-radius:12px;background:var(--accent-soft);border:1px solid var(--accent-line);display:flex;align-items:center;justify-content:center">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 8V4M9 4h6"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/></svg>
+        </div>
+        <div>
+          <div style="font-weight:700;font-size:15px;margin-bottom:3px">Pack IA</div>
+          <div style="font-size:13px;color:var(--text-dim)">Audit 600 € · Outil 1 500–4 000 € · Maintenance +350 €/mois</div>
+        </div>
+        <a class="link-arrow" href="#contact" style="margin-left:auto;white-space:nowrap">En parler<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:24px 28px;display:flex;align-items:center;gap:20px">
+        <div style="flex-shrink:0;width:44px;height:44px;border-radius:12px;background:var(--amber-soft);border:1px solid var(--amber-line);display:flex;align-items:center;justify-content:center">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M7 21h10"/></svg>
+        </div>
+        <div>
+          <div style="font-weight:700;font-size:15px;margin-bottom:3px">Site one-shot</div>
+          <div style="font-size:13px;color:var(--text-dim)">Landing 750 € · Vitrine 1 500 € · E-commerce 4 200 € · Sur-mesure 5 500–8 000 €</div>
+        </div>
+        <a class="link-arrow" href="#contact" style="margin-left:auto;white-space:nowrap">En parler<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ MÉTHODE ============================================================ -->
+<section class="section" id="methode">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Notre méthode</span>
+      <h2>Du diagnostic au partenariat — sans risque.</h2>
+      <p>Chaque étape a un ROI mesurable, indépendamment de la suivante. Vous voyez les résultats avant de vous engager.</p>
+    </div>
+    <div class="method">
+      <div class="mstep" data-reveal>
+        <!-- Agents contextuels étape 01 -->
+        <div class="mstep__agents" aria-hidden="true">
+          <svg class="agent-svg" data-agent="analytics" width="40" height="40" viewBox="0 0 48 48" fill="none">
+            <defs><linearGradient id="ms1a" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="48" height="48" rx="13" fill="url(#ms1a)"/><rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#0B1120"/>
+            <circle cx="17" cy="20" r="3.5" fill="#0D9488"/><circle cx="31" cy="20" r="3.5" fill="#0D9488"/>
+            <path d="M17 27 Q24 32 31 27" stroke="#0D9488" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <polyline points="14,43 18,38 22,41 26,36 32,33" stroke="#0D9488" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+          </svg>
+          <svg class="agent-svg" data-agent="seo" width="40" height="40" viewBox="0 0 48 48" fill="none">
+            <defs><linearGradient id="ms1b" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="48" height="48" rx="13" fill="url(#ms1b)"/><rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#0B1120"/>
+            <circle cx="17" cy="20" r="3.5" fill="#5DCAA5"/><circle cx="31" cy="20" r="3.5" fill="#5DCAA5"/>
+            <path d="M17 27 Q24 33 31 27" stroke="#5DCAA5" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <circle cx="20" cy="37" r="3" stroke="#5DCAA5" stroke-width="1.5" fill="none" opacity=".5"/>
+            <line x1="22.5" y1="39.5" x2="26" y2="43" stroke="#5DCAA5" stroke-width="1.5" stroke-linecap="round" opacity=".5"/>
+          </svg>
+        </div>
+        <div class="mstep__top"><span class="mstep__num">01</span><span class="mstep__when">1 à 2 jours</span></div>
+        <h3>Diagnostic Digital 360°</h3>
+        <p>On analyse votre présence digitale complète : site, réseaux, SEO, concurrents. Vous repartez avec un rapport actionnable — que vous travailliez avec nous ou non.</p>
+      </div>
+      <div class="mstep" data-reveal style="--d:120ms">
+        <!-- Agents contextuels étape 02 -->
+        <div class="mstep__agents" aria-hidden="true">
+          <svg class="agent-svg" data-agent="web" width="40" height="40" viewBox="0 0 48 48" fill="none">
+            <defs><linearGradient id="ms2a" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="48" height="48" rx="13" fill="url(#ms2a)"/><rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#0B1120"/>
+            <circle cx="17" cy="20" r="3.5" fill="#0D9488"/><circle cx="31" cy="20" r="3.5" fill="#0D9488"/>
+            <path d="M17 27 Q24 33 31 27" stroke="#0D9488" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M36 38 l3-3-3-3" stroke="#0D9488" stroke-width="1.5" fill="none" stroke-linecap="round" opacity=".5"/>
+          </svg>
+          <svg class="agent-svg" data-agent="editorial" width="40" height="40" viewBox="0 0 48 48" fill="none">
+            <defs><linearGradient id="ms2b" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="48" height="48" rx="13" fill="url(#ms2b)"/><rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#0B1120"/>
+            <circle cx="17" cy="20" r="3.5" fill="#5DCAA5"/><circle cx="31" cy="20" r="3.5" fill="#5DCAA5"/>
+            <path d="M17 27 Q24 33 31 27" stroke="#5DCAA5" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <line x1="16" y1="37" x2="32" y2="37" stroke="#5DCAA5" stroke-width="1.5" stroke-linecap="round" opacity=".5"/>
+          </svg>
+        </div>
+        <div class="mstep__top"><span class="mstep__num">02</span><span class="mstep__when">1 à 4 semaines</span></div>
+        <h3>Mission one-shot ciblée</h3>
+        <p>Sur la base du diagnostic, on démarre par une mission concrète : refonte du site, pack automatisation ou stratégie Social Media. Les résultats avant l'engagement.</p>
+      </div>
+      <div class="mstep" data-reveal style="--d:240ms">
+        <!-- Agents contextuels étape 03 -->
+        <div class="mstep__agents" aria-hidden="true">
+          <svg class="agent-svg" data-agent="account" width="40" height="40" viewBox="0 0 48 48" fill="none">
+            <defs><linearGradient id="ms3a" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="48" height="48" rx="13" fill="url(#ms3a)"/><rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#0B1120"/>
+            <circle cx="17" cy="20" r="3.5" fill="#5DCAA5"/><circle cx="31" cy="20" r="3.5" fill="#5DCAA5"/>
+            <path d="M17 27 Q24 33 31 27" stroke="#5DCAA5" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M20 37 a4 4 0 0 1 8 0" stroke="#5DCAA5" stroke-width="1.5" fill="none" stroke-linecap="round" opacity=".5"/>
+          </svg>
+          <svg class="agent-svg" data-agent="finance" width="40" height="40" viewBox="0 0 48 48" fill="none">
+            <defs><linearGradient id="ms3b" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+            <rect width="48" height="48" rx="13" fill="url(#ms3b)"/><rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#0B1120"/>
+            <circle cx="17" cy="20" r="3.5" fill="#0D9488"/><circle cx="31" cy="20" r="3.5" fill="#0D9488"/>
+            <path d="M17 27 Q24 32 31 27" stroke="#0D9488" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M24 34 L24 44 M20 37 L28 37" stroke="#0D9488" stroke-width="1.5" stroke-linecap="round" opacity=".5"/>
+          </svg>
+        </div>
+        <div class="mstep__top"><span class="mstep__num">03</span><span class="mstep__when">dès le mois 2</span></div>
+        <h3>Retainer mensuel</h3>
+        <p>Une fois la valeur prouvée, on entre dans un partenariat mensuel : accompagnement continu, optimisations, nouveaux axes. Tarif fixe et prévisible.</p>
+      </div>
+    </div>
+    <div class="method-rule" data-reveal>
+      <span class="badge">La règle d'or Lumi</span>
+      <blockquote>« Ne jamais démarrer un retainer sans avoir d'abord prouvé notre valeur sur une mission concrète. »</blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ COMPÉTENCES ============================================================ -->
+<section class="section section--tight" id="competences">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Ce qu'on maîtrise</span>
+      <h2>Une stack rodée, jamais surfacturée.</h2>
+    </div>
+    <div class="skills">
+      <div class="skill-group" data-reveal>
+        <div class="skill-group__label">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></span>
+          <h3>Web &amp; Design</h3>
+        </div>
+        <div class="tags"><span class="tag-chip">Webflow</span><span class="tag-chip">WordPress</span><span class="tag-chip">Figma</span><span class="tag-chip">HTML / CSS</span><span class="tag-chip">JavaScript</span><span class="tag-chip">SEO local</span></div>
+      </div>
+      <div class="skill-group" data-reveal>
+        <div class="skill-group__label">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-9 8.5 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.2A8.5 8.5 0 0 1 12 3a8.38 8.38 0 0 1 9 8.5z"/></svg></span>
+          <h3>Social Media</h3>
+        </div>
+        <div class="tags"><span class="tag-chip">Stratégie éditoriale</span><span class="tag-chip">Instagram</span><span class="tag-chip">TikTok</span><span class="tag-chip">LinkedIn B2B</span><span class="tag-chip">Meta Ads</span><span class="tag-chip">Reporting</span></div>
+      </div>
+      <div class="skill-group" data-reveal>
+        <div class="skill-group__label">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 8V4M9 4h6"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/></svg></span>
+          <h3>Automatisation &amp; IA</h3>
+        </div>
+        <div class="tags"><span class="tag-chip">N8N</span><span class="tag-chip">Claude API</span><span class="tag-chip">Brevo</span><span class="tag-chip">WhatsApp Business</span><span class="tag-chip">Chatbots IA</span><span class="tag-chip">Agents IA sur mesure</span></div>
+      </div>
+      <div class="skill-group" data-reveal>
+        <div class="skill-group__label">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></span>
+          <h3>Outils &amp; analytics</h3>
+        </div>
+        <div class="tags"><span class="tag-chip">Salesforce</span><span class="tag-chip">HubSpot</span><span class="tag-chip">Plausible</span><span class="tag-chip">Stripe</span><span class="tag-chip">Henrri</span><span class="tag-chip">Notion</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ MISSIONS ============================================================ -->
+<section class="section" id="resultats">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Missions en cours</span>
+      <h2>Ce qu'on livre, concrètement.</h2>
+      <p>Deux clients accompagnés depuis le lancement. Voici ce qui a été produit.</p>
+    </div>
+    <div class="kpi-row">
+      <div class="kpi" data-reveal><strong>2–4 sem.</strong><span>pour un site vitrine livré et en ligne</span></div>
+      <div class="kpi" data-reveal style="--d:90ms"><strong>30</strong><span>agents IA mobilisés sur chaque mission</span></div>
+      <div class="kpi" data-reveal style="--d:180ms"><strong>100 %</strong><span>propriétaire de vos livrables dès la livraison</span></div>
+      <div class="kpi" data-reveal style="--d:270ms"><strong>1</strong><span>interlocuteur humain, du brief à la livraison</span></div>
+    </div>
+    <div class="results">
+      <div class="result" data-reveal>
+        <div class="result__client">
+          <span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v3"/><rect x="9" y="11" width="14" height="10" rx="2"/></svg></span>
+          <div><div class="name">100P Location</div><div class="sec">Location voiture sans permis · Vichy</div></div>
+        </div>
+        <ul class="result__list">
+          <li><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="txt"><b>Site vitrine production-ready</b> livré en 2 semaines (SEO, accessibilité, PWA, formulaire)</span></li>
+          <li><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="txt"><b>Identité visuelle complète</b> — logo système, charte graphique, déclinaisons</span></li>
+          <li><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="txt"><b>Stratégie éditoriale Instagram</b> — calendrier juillet prêt, posts prêts à publier</span></li>
+        </ul>
+      </div>
+      <div class="result" data-reveal style="--d:120ms">
+        <div class="result__client">
+          <span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2z"/><path d="M16 17v2a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1v-2"/></svg></span>
+          <div><div class="name">BeLoc</div><div class="sec">Location véhicules luxe &amp; premium · Auvergne-Rhône-Alpes</div></div>
+        </div>
+        <ul class="result__list">
+          <li><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="txt"><b>Site marchand complexe</b> livré — dark theme premium, tunnel réservation, 5 véhicules configurables</span></li>
+          <li><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="txt"><b>Stratégie digitale de lancement</b> — positionnement, 4 canaux d'acquisition, plan 90 jours</span></li>
+          <li><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="txt"><b>Pack Visibilité actif</b> — suivi mensuel, contenu réseaux, reporting KPIs</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ FAQ ============================================================ -->
+<section class="section section--tight" id="faq">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Questions fréquentes</span>
+      <h2>Ce qu'on nous demande souvent.</h2>
+    </div>
+    <div class="faq-list" data-reveal>
+
+      <details class="faq-item">
+        <summary class="faq-q">C'est quoi exactement Lumi ?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="faq-a">Cabinet de conseil en stratégie d'entreprise digitale fondé par Thibault Meunier, basé à Vichy. Thibault cadre la stratégie business. Yaniss, expert dev web, développe les solutions techniques. L'IA exécute à grande échelle. Développement web, visibilité digitale, automatisation et growth — tout en un, sans sous-traitance. Pour les TPE/PME et commerces de ville qui veulent performer sans s'éparpiller.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">Qui produit réellement le contenu et le code ?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="faq-a">Thibault cadre la stratégie et valide chaque livrable. Yaniss architecture et développe toutes les solutions techniques. La puissance de l'IA est mobilisée pour l'exécution — textes, code, visuels, rapports — en parallèle et à grande vitesse. Résultat : la réactivité d'une agence de 30 personnes avec la rigueur de deux experts dédiés.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">Combien de temps pour avoir un site en ligne ?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="faq-a">2 à 4 semaines pour un site vitrine (3 à 5 pages), 3 à 6 semaines pour un site e-commerce ou marchand complexe. Le délai est confirmé au brief initial et inclus dans chaque devis. Vous êtes livré avec le code source, sans dépendance technique.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">Quels sont les engagements sur les packs mensuels ?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="faq-a">Engagement minimum de 6 mois, avec un préavis de résiliation de 30 jours. Vous êtes propriétaire à 100 % de tous vos livrables dès la livraison — site, contenus, visuels, données. Le budget publicité (Meta Ads, Google Ads) est facturé séparément en sus des packs.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">Est-ce qu'il faut un gros budget pour travailler avec vous ?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="faq-a">Le Pack Présence démarre à 490 €/mois (site + 1 réseau social + GMB). Pour un one-shot, un site vitrine 3–5 pages est à 1 500 €. On s'adapte à la réalité de chaque client — un Diagnostic Digital 360° gratuit permet d'identifier les actions les plus rentables avant tout engagement.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">Vous travaillez uniquement avec les TPE/PME ?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="faq-a">Oui, c'est notre coeur de cible : commerces de ville, artisans, professions libérales, agences 100 % en ligne, startups en phase de lancement. Des structures agiles où chaque euro investi doit être rentable rapidement — et où un interlocuteur unique fait toute la différence.</div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ CTA FINAL + FORMULAIRE ============================================================ -->
+<section class="section final-cta" id="contact">
+  <div class="glow-bed" aria-hidden="true"></div>
+  <div class="wrap final-cta__inner">
+    <h2 data-reveal>Commencez sans prendre le moindre risque.</h2>
+    <p data-reveal style="--d:120ms">Un Diagnostic Digital 360° suffit : on analyse votre présence complète et on identifie vos 3 priorités. Vous repartez avec un rapport actionnable — que vous travailliez avec nous ou non.</p>
+    <p class="micro" data-reveal style="--d:160ms">1 à 2 jours · votre seul investissement : 1 h de brief initial</p>
+
+    <!-- Conveyor belt agents -->
+    <div class="conveyor-wrap" aria-hidden="true" data-reveal style="--d:180ms">
+      <div class="conveyor-track">
+        <!-- 6 agents x2 pour le loop -->
+        <!-- Web -->
+        <svg data-agent="web" width="48" height="48" viewBox="0 0 48 48" fill="none" style="flex-shrink:0">
+          <defs><linearGradient id="cv-web" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+          <rect width="48" height="48" rx="13" fill="url(#cv-web)"/><rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#0B1120"/>
+          <g transform="translate(12 12)" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></g>
+        </svg>
+        <!-- SEO -->
+        <svg data-agent="seo" width="48" height="48" viewBox="0 0 48 48" fill="none" style="flex-shrink:0">
+          <defs><linearGradient id="cv-seo" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+          <rect width="48" height="48" rx="13" fill="url(#cv-seo)"/><rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#0B1120"/>
+          <g transform="translate(12 12)" stroke="#5DCAA5" stroke-width="1.8" stroke-linecap="round" fill="none"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></g>
+        </svg>
+        <!-- Instagram -->
+        <svg data-agent="instagram" width="48" height="48" viewBox="0 0 48 48" fill="none" style="flex-shrink:0">
+          <defs><linearGradient id="cv-ig" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+          <rect width="48" height="48" rx="13" fill="url(#cv-ig)"/><rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#0B1120"/>
+          <g transform="translate(12 12)" stroke="#5DCAA5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></g>
+        </svg>
+        <!-- Analytics -->
+        <svg data-agent="analytics" width="48" height="48" viewBox="0 0 48 48" fill="none" style="flex-shrink:0">
+          <defs><linearGradient id="cv-anl" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+          <rect width="48" height="48" rx="13" fill="url(#cv-anl)"/><rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#0B1120"/>
+          <g transform="translate(12 12)" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" fill="none"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></g>
+        </svg>
+        <!-- LinkedIn -->
+        <svg data-agent="linkedin" width="48" height="48" viewBox="0 0 48 48" fill="none" style="flex-shrink:0">
+          <defs><linearGradient id="cv-li" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+          <rect width="48" height="48" rx="13" fill="url(#cv-li)"/><rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#0B1120"/>
+          <g transform="translate(12 12)" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></g>
+        </svg>
+        <!-- Finance -->
+        <svg data-agent="finance" width="48" height="48" viewBox="0 0 48 48" fill="none" style="flex-shrink:0">
+          <defs><linearGradient id="cv-fin" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#EF9F27"/></linearGradient></defs>
+          <rect width="48" height="48" rx="13" fill="url(#cv-fin)"/><rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#0B1120"/>
+          <g transform="translate(12 12)" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></g>
+        </svg>
+        <!-- Doublon pour loop infini -->
+        <svg data-agent="web" width="48" height="48" viewBox="0 0 48 48" fill="none" style="flex-shrink:0">
+          <rect width="48" height="48" rx="13" fill="url(#cv-web)"/><rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#0B1120"/>
+          <g transform="translate(12 12)" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></g>
+        </svg>
+        <svg data-agent="seo" width="48" height="48" viewBox="0 0 48 48" fill="none" style="flex-shrink:0">
+          <rect width="48" height="48" rx="13" fill="url(#cv-seo)"/><rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#0B1120"/>
+          <g transform="translate(12 12)" stroke="#5DCAA5" stroke-width="1.8" stroke-linecap="round" fill="none"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></g>
+        </svg>
+        <svg data-agent="instagram" width="48" height="48" viewBox="0 0 48 48" fill="none" style="flex-shrink:0">
+          <rect width="48" height="48" rx="13" fill="url(#cv-ig)"/><rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#0B1120"/>
+          <g transform="translate(12 12)" stroke="#5DCAA5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></g>
+        </svg>
+        <svg data-agent="analytics" width="48" height="48" viewBox="0 0 48 48" fill="none" style="flex-shrink:0">
+          <rect width="48" height="48" rx="13" fill="url(#cv-anl)"/><rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#0B1120"/>
+          <g transform="translate(12 12)" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" fill="none"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></g>
+        </svg>
+        <svg data-agent="linkedin" width="48" height="48" viewBox="0 0 48 48" fill="none" style="flex-shrink:0">
+          <rect width="48" height="48" rx="13" fill="url(#cv-li)"/><rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#0B1120"/>
+          <g transform="translate(12 12)" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></g>
+        </svg>
+        <svg data-agent="finance" width="48" height="48" viewBox="0 0 48 48" fill="none" style="flex-shrink:0">
+          <rect width="48" height="48" rx="13" fill="url(#cv-fin)"/><rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#0B1120"/>
+          <g transform="translate(12 12)" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></g>
+        </svg>
+      </div>
+    </div>
+    <p data-reveal style="--d:200ms;text-align:center;font-size:12.5px;color:var(--text-dim);letter-spacing:.06em;text-transform:uppercase;margin-bottom:32px;">Toute l'équipe Lumi travaille pour vous, dès le premier jour</p>
+
+    <div class="contact-form" data-reveal style="--d:220ms">
+      <form name="diagnostic" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="diagnostic" />
+        <p style="display:none"><input name="bot-field" /></p>
+
+        <div class="contact-form__grid">
+          <div class="contact-form__field">
+            <label for="prenom">Prénom *</label>
+            <input type="text" id="prenom" name="prenom" placeholder="Thibault" required />
+          </div>
+          <div class="contact-form__field">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" placeholder="contact@monentreprise.fr" required />
+          </div>
+          <div class="contact-form__field">
+            <label for="telephone">Téléphone</label>
+            <input type="tel" id="telephone" name="telephone" placeholder="06 00 00 00 00" />
+          </div>
+          <div class="contact-form__field">
+            <label for="besoin">Votre besoin principal *</label>
+            <select id="besoin" name="besoin" required>
+              <option value="" disabled selected>Choisir…</option>
+              <option value="site-web">Site web vitrine</option>
+              <option value="social-media">Communication &amp; Social Media</option>
+              <option value="automatisation-ia">Automatisation IA &amp; Outils</option>
+              <option value="strategie-globale">Stratégie digitale globale</option>
+              <option value="autre">Autre / Je ne sais pas encore</option>
+            </select>
+          </div>
+          <div class="contact-form__field contact-form__field--full">
+            <label for="message">Décrivez votre situation en 2-3 phrases</label>
+            <textarea id="message" name="message" placeholder="Mon activité, ma problématique actuelle, ce que j'attends de ce diagnostic…"></textarea>
+          </div>
+        </div>
+
+        <div class="contact-form__submit">
+          <span class="contact-form__note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Aucun démarchage — réponse sous 24 h
+          </span>
+          <button type="submit" class="btn btn--primary btn--lg">
+            Réserver mon Diagnostic 360°
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </form>
+      <div class="form-success" id="formSuccess">
+        ✓ Demande reçue — on revient vers vous sous 24 h.
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================ FOOTER ============================================================ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="#top" aria-label="Lumi — accueil">
+          <div class="brand__icon-wrap">
+            <div class="brand__icon-inner">
+              <svg class="brand__mark" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="5" y="3" width="3.2" height="12" rx="1" fill="#0D9488"/>
+                <rect x="5" y="12.2" width="10" height="2.8" rx="1" fill="#0D9488"/>
+              </svg>
+            </div>
+          </div>
+          <div class="brand__text">
+            <span class="brand__wordmark">LUMI</span>
+            <span class="brand__tagline">Stratégie digitale</span>
+          </div>
+        </a>
+        <p>Cabinet de conseil opérationnel — stratégie digitale, développement web et automatisation IA pour les TPE/PME et commerces de ville.</p>
+      </div>
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h4>Nos axes</h4>
+          <ul>
+            <li><a href="#offres">Communication &amp; Social Media</a></li>
+            <li><a href="#offres">Développement Web &amp; Design</a></li>
+            <li><a href="#offres">Automatisation IA &amp; Outils</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Cabinet</h4>
+          <ul>
+            <li><a href="#fondateurs">Thibault &amp; l'équipe</a></li>
+            <li><a href="#methode">Notre méthode</a></li>
+            <li><a href="#resultats">Résultats terrain</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:contact@lumi.fr" rel="noopener">contact@lumi.fr</a></li>
+            <li><a href="#contact">Diagnostic Digital 360°</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>Lumi © 2026 · Thibault Meunier · Vichy, France</span>
+      <span style="display:flex; gap:22px; flex-wrap:wrap;">
+        <a href="/mentions-legales" style="color:inherit">Mentions légales</a>
+        <a href="/politique-confidentialite" style="color:inherit">Politique de confidentialité</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   LUMI — interactions & motion
+   ============================================================ */
+(function () {
+  'use strict';
+
+  var root = document.documentElement;
+  root.classList.add('js');
+
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- Header collant ---- */
+  var header = document.getElementById('header');
+  function onScroll() {
+    if (window.scrollY > 12) header.classList.add('is-stuck');
+    else header.classList.remove('is-stuck');
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---- Reveal au scroll ---- */
+  var revealEls = [].slice.call(document.querySelectorAll('[data-reveal]'));
+  function revealAll() { revealEls.forEach(function (el) { el.classList.add('in'); }); }
+
+  if (reduceMotion) {
+    revealAll();
+  } else {
+    var checkReveal = function () {
+      var trigger = window.innerHeight * 0.92;
+      revealEls = revealEls.filter(function (el) {
+        if (el.getBoundingClientRect().top < trigger) { el.classList.add('in'); return false; }
+        return true;
+      });
+    };
+    window.addEventListener('scroll', checkReveal, { passive: true });
+    window.addEventListener('resize', checkReveal);
+    checkReveal();
+    setTimeout(revealAll, 1600);
+    setTimeout(function () {
+      var s = document.createElement('style');
+      s.textContent = '.js .hero [data-reveal]{transition:none !important;}';
+      document.head.appendChild(s);
+    }, 1500);
+  }
+
+  /* ---- Parallax léger ---- */
+  var parallaxEls = [].slice.call(document.querySelectorAll('[data-parallax]'));
+  if (!reduceMotion && parallaxEls.length) {
+    var ticking = false;
+    function applyParallax() {
+      var vh = window.innerHeight;
+      parallaxEls.forEach(function (el) {
+        if (getComputedStyle(el).display === 'none') { el.style.transform = ''; return; }
+        var rect = el.getBoundingClientRect();
+        var center = rect.top + rect.height / 2;
+        var delta = (center - vh / 2) / vh;
+        var strength = parseFloat(el.getAttribute('data-parallax')) || 0.05;
+        el.style.transform = 'translate3d(0,' + (-delta * vh * strength).toFixed(1) + 'px,0)';
+      });
+      ticking = false;
+    }
+    window.addEventListener('scroll', function () {
+      if (!ticking) { window.requestAnimationFrame(applyParallax); ticking = true; }
+    }, { passive: true });
+    window.addEventListener('resize', applyParallax);
+    applyParallax();
+  }
+
+  /* ---- Bandeau top ---- */
+  var topbar = document.getElementById('topbar');
+  var topbarClose = document.getElementById('topbarClose');
+  var topbarRestore = document.getElementById('topbarRestore');
+  var headerEl = document.getElementById('header');
+
+  function closeTopbar() {
+    topbar.classList.add('is-hidden');
+    headerEl.classList.add('topbar-closed');
+    topbarRestore.classList.add('visible');
+    try { sessionStorage.setItem('topbar-closed', '1'); } catch(e) {}
+  }
+  function openTopbar() {
+    topbar.classList.remove('is-hidden');
+    headerEl.classList.remove('topbar-closed');
+    topbarRestore.classList.remove('visible');
+    try { sessionStorage.removeItem('topbar-closed'); } catch(e) {}
+  }
+  if (topbarClose) topbarClose.addEventListener('click', closeTopbar);
+  if (topbarRestore) topbarRestore.addEventListener('click', openTopbar);
+  try { if (sessionStorage.getItem('topbar-closed')) closeTopbar(); } catch(e) {}
+
+  /* ---- Formulaire de contact ---- */
+  var contactForm = document.querySelector('form[name="diagnostic"]');
+  var formSuccess = document.getElementById('formSuccess');
+  if (contactForm) {
+    contactForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var data = new FormData(contactForm);
+      fetch('/', { method: 'POST', body: data })
+        .then(function () {
+          contactForm.style.display = 'none';
+          formSuccess.style.display = 'block';
+        })
+        .catch(function () {
+          contactForm.submit();
+        });
+    });
+  }
+
+  /* ---- Compteurs animés section équipe ---- */
+  if (!reduceMotion && 'IntersectionObserver' in window) {
+    var counterEls = [].slice.call(document.querySelectorAll('[data-counter]'));
+    var counterObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        counterObserver.unobserve(entry.target);
+        var el = entry.target;
+        var target = parseInt(el.getAttribute('data-counter'), 10);
+        var suffix = el.getAttribute('data-suffix') || '';
+        var duration = 900;
+        var start = null;
+        function step(ts) {
+          if (!start) start = ts;
+          var progress = Math.min((ts - start) / duration, 1);
+          var eased = 1 - Math.pow(1 - progress, 3);
+          var current = Math.round(eased * target);
+          el.textContent = current + suffix;
+          if (progress < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      });
+    }, { threshold: 0.5 });
+    counterEls.forEach(function (el) { counterObserver.observe(el); });
+  }
+
+  /* ---- Menu mobile ---- */
+  var toggle = document.getElementById('navToggle');
+  var drawer = document.getElementById('drawer');
+  var drawerClose = document.getElementById('drawerClose');
+  function openDrawer() {
+    drawer.classList.add('open');
+    drawer.setAttribute('aria-hidden', 'false');
+    if (toggle) toggle.setAttribute('aria-expanded', 'true');
+    drawerClose.focus();
+  }
+  function closeDrawer() {
+    drawer.classList.remove('open');
+    drawer.setAttribute('aria-hidden', 'true');
+    if (toggle) { toggle.setAttribute('aria-expanded', 'false'); toggle.focus(); }
+  }
+  if (toggle) toggle.addEventListener('click', openDrawer);
+  if (drawerClose) drawerClose.addEventListener('click', closeDrawer);
+  drawer.querySelectorAll('[data-close]').forEach(function (a) {
+    a.addEventListener('click', closeDrawer);
+  });
+  /* Fermer le drawer avec la touche Escape */
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && drawer.classList.contains('open')) closeDrawer();
+  });
+})();
+</script>
+
+</body>
+</html>
